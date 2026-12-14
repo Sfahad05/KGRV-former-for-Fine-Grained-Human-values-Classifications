@@ -45,7 +45,6 @@ source .venv/bin/activate
 
 ```bash
 pip install --upgrade pip
-# If you provide a requirements.txt file:
 pip install -r requirements.txt
 ```
 
