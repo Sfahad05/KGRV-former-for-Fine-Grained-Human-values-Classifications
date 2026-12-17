@@ -1,0 +1,6 @@
+analysis,n_seeds,mean,sd,min,max,interpretation
+macro_f1_all_10,5,0.7888346038301236,0.01061700730620625,0.7783951255053291,0.8052425047589992,Primary ten-class macro-F1
+macro_f1_excluding_tradition,5,0.7882475990269348,0.010725871652919055,0.7757202489928351,0.8032106262028097,Descriptive sensitivity analysis; not a replacement for the primary ten-class score
+macro_f1_excluding_universalism,5,0.7779452053421883,0.0070648619884501095,0.7719854217285962,0.790138730777973,Descriptive sensitivity analysis; not a replacement for the primary ten-class score
+macro_f1_excluding_both_rare,5,0.7759236501276087,0.007910021885344655,0.7655424229740824,0.7859648956546315,Descriptive sensitivity analysis; not a replacement for the primary ten-class score
+rare_class_macro_f1,5,0.8404784186401834,0.03933588505235986,0.78125,0.8823529411764706,Descriptive sensitivity analysis; not a replacement for the primary ten-class score

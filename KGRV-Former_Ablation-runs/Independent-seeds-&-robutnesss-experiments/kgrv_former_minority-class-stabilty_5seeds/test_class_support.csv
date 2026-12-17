@@ -1,0 +1,11 @@
+class_index,class,test_support,is_minority_target
+0,self_direction,417,False
+1,stimulation,159,False
+2,hedonism,272,False
+3,achievement,95,False
+4,power,43,False
+5,security,125,False
+6,conformity,313,False
+7,tradition,10,True
+8,benevolence,219,False
+9,universalism,18,True

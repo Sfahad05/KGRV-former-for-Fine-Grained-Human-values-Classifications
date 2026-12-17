@@ -1,0 +1,171 @@
+{
+  "seed": 46,
+  "selection_summary": {
+    "best_epoch": 6,
+    "best_macro_f1": 0.8188136267085104,
+    "best_weighted_f1": 0.7935740235895586,
+    "best_accuracy": 0.7952146375791695
+  },
+  "validation_metrics": {
+    "accuracy": 0.7952146375791695,
+    "macro_f1": 0.8188136267085104,
+    "weighted_f1": 0.7935740235895586,
+    "loss": 0.26852273911740004
+  },
+  "test_metrics": {
+    "accuracy": 0.7755834829443446,
+    "macro_f1": 0.7904854105927772,
+    "weighted_f1": 0.7734184359518578
+  },
+  "sensitivity_metrics": {
+    "macro_f1_all_10": 0.7904854105927772,
+    "macro_f1_excluding_tradition": 0.7868138549070073,
+    "macro_f1_excluding_universalism": 0.7767298212935619,
+    "macro_f1_excluding_both_rare": 0.7708798724846688,
+    "rare_class_macro_f1": 0.8689075630252101
+  },
+  "minority_class_support": {
+    "tradition": 10,
+    "universalism": 18
+  },
+  "selection_augmentation": {
+    "mode": "hybrid_weighted_sampler_plus_synthetic_text",
+    "median_count": 683,
+    "trigger_threshold": 205,
+    "classes": {
+      "self_direction": {
+        "original": 2006,
+        "target": 2006,
+        "synthetic_added": 0
+      },
+      "stimulation": {
+        "original": 767,
+        "target": 767,
+        "synthetic_added": 0
+      },
+      "hedonism": {
+        "original": 1310,
+        "target": 1310,
+        "synthetic_added": 0
+      },
+      "achievement": {
+        "original": 457,
+        "target": 457,
+        "synthetic_added": 0
+      },
+      "power": {
+        "original": 210,
+        "target": 210,
+        "synthetic_added": 0
+      },
+      "security": {
+        "original": 599,
+        "target": 599,
+        "synthetic_added": 0
+      },
+      "conformity": {
+        "original": 1510,
+        "target": 1510,
+        "synthetic_added": 0
+      },
+      "tradition": {
+        "original": 47,
+        "target": 59,
+        "synthetic_added": 12
+      },
+      "benevolence": {
+        "original": 1056,
+        "target": 1056,
+        "synthetic_added": 0
+      },
+      "universalism": {
+        "original": 86,
+        "target": 108,
+        "synthetic_added": 22
+      }
+    }
+  },
+  "final_augmentation": {
+    "mode": "hybrid_weighted_sampler_plus_synthetic_text",
+    "median_count": 803,
+    "trigger_threshold": 241,
+    "classes": {
+      "self_direction": {
+        "original": 2360,
+        "target": 2360,
+        "synthetic_added": 0
+      },
+      "stimulation": {
+        "original": 902,
+        "target": 902,
+        "synthetic_added": 0
+      },
+      "hedonism": {
+        "original": 1541,
+        "target": 1541,
+        "synthetic_added": 0
+      },
+      "achievement": {
+        "original": 538,
+        "target": 538,
+        "synthetic_added": 0
+      },
+      "power": {
+        "original": 247,
+        "target": 247,
+        "synthetic_added": 0
+      },
+      "security": {
+        "original": 705,
+        "target": 705,
+        "synthetic_added": 0
+      },
+      "conformity": {
+        "original": 1777,
+        "target": 1777,
+        "synthetic_added": 0
+      },
+      "tradition": {
+        "original": 55,
+        "target": 69,
+        "synthetic_added": 14
+      },
+      "benevolence": {
+        "original": 1243,
+        "target": 1243,
+        "synthetic_added": 0
+      },
+      "universalism": {
+        "original": 101,
+        "target": 127,
+        "synthetic_added": 26
+      }
+    }
+  },
+  "final_retraining": {
+    "best_epoch": 6,
+    "final_epochs": 8
+  },
+  "training_recipe": {
+    "architecture_unchanged": true,
+    "fixed_pso_config": {
+      "lr": 5e-05,
+      "weight_decay": 0.010984,
+      "dropout": 0.084418,
+      "gat_dropout": 0.270805,
+      "contrastive_weight": 0.046682,
+      "value_reg_weight": 0.024336,
+      "graph_mix_init": 0.117678,
+      "fgm_eps": 0.204652,
+      "logit_scale_init": 11.707882
+    },
+    "weighted_sampler": true,
+    "synthetic_augmentation": true,
+    "fgm": true,
+    "batch_size": 8,
+    "max_length": 128,
+    "learning_rate": 5e-05,
+    "weight_decay": 0.010984,
+    "epochs_limit": 8
+  }
+}
