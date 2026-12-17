@@ -1,0 +1,273 @@
+{
+  "experiment_name": "KGRV-Former quick run - without relational Transformer ablation",
+  "selected_lr": 5e-05,
+  "selected_search_config": {
+    "lr": 5e-05,
+    "weight_decay": 0.010984,
+    "dropout": 0.084418,
+    "gat_dropout": 0.270805,
+    "contrastive_weight": 0.046682,
+    "value_reg_weight": 0.024336,
+    "graph_mix_init": 0.117678,
+    "fgm_eps": 0.204652,
+    "logit_scale_init": 11.707882
+  },
+  "search_strategy": "fixed_previous_pso_config_no_search",
+  "cv_mean_macro_f1": null,
+  "cv_std_macro_f1": null,
+  "selection_summary": {
+    "best_epoch": 8,
+    "best_macro_f1": 0.7983885961187429,
+    "best_weighted_f1": 0.7811983989674638,
+    "best_accuracy": 0.7803590285110876
+  },
+  "val_metrics": {
+    "accuracy": 0.7803590285110876,
+    "macro_f1": 0.7983885961187429,
+    "weighted_f1": 0.7811983989674638,
+    "loss": 0.3014569084684388
+  },
+  "test_metrics": {
+    "accuracy": 0.7815679233991621,
+    "macro_f1": 0.8005610869700901,
+    "weighted_f1": 0.7798590678298684,
+    "loss": 0.29777868209700836
+  },
+  "test_metrics_final": {
+    "accuracy": 0.7815679233991621,
+    "macro_f1": 0.8005610869700901,
+    "weighted_f1": 0.7798590678298684,
+    "loss": 0.29777868209700836
+  },
+  "label_order": [
+    "self_direction",
+    "stimulation",
+    "hedonism",
+    "achievement",
+    "power",
+    "security",
+    "conformity",
+    "tradition",
+    "benevolence",
+    "universalism"
+  ],
+  "display_labels": [
+    "self direction",
+    "stimulation",
+    "hedonism",
+    "achievement",
+    "power",
+    "security",
+    "conformity",
+    "tradition",
+    "benevolence",
+    "universalism"
+  ],
+  "lr_results": [
+    {
+      "method": "fixed_previous_pso_config",
+      "note": "PSO search skipped; configuration loaded from previous best PSO run.",
+      "candidate_config": {
+        "lr": 5e-05,
+        "weight_decay": 0.010984,
+        "dropout": 0.084418,
+        "gat_dropout": 0.270805,
+        "contrastive_weight": 0.046682,
+        "value_reg_weight": 0.024336,
+        "graph_mix_init": 0.117678,
+        "fgm_eps": 0.204652,
+        "logit_scale_init": 11.707882
+      }
+    }
+  ],
+  "resampling": {
+    "selection_augmentation": {
+      "mode": "hybrid_weighted_sampler_plus_synthetic_text",
+      "median_count": 723,
+      "trigger_threshold": 217,
+      "classes": {
+        "self_direction": {
+          "original": 2124,
+          "target": 2124,
+          "synthetic_added": 0
+        },
+        "stimulation": {
+          "original": 812,
+          "target": 812,
+          "synthetic_added": 0
+        },
+        "hedonism": {
+          "original": 1387,
+          "target": 1387,
+          "synthetic_added": 0
+        },
+        "achievement": {
+          "original": 484,
+          "target": 484,
+          "synthetic_added": 0
+        },
+        "power": {
+          "original": 222,
+          "target": 222,
+          "synthetic_added": 0
+        },
+        "security": {
+          "original": 634,
+          "target": 634,
+          "synthetic_added": 0
+        },
+        "conformity": {
+          "original": 1599,
+          "target": 1599,
+          "synthetic_added": 0
+        },
+        "tradition": {
+          "original": 50,
+          "target": 63,
+          "synthetic_added": 13
+        },
+        "benevolence": {
+          "original": 1119,
+          "target": 1119,
+          "synthetic_added": 0
+        },
+        "universalism": {
+          "original": 91,
+          "target": 114,
+          "synthetic_added": 23
+        }
+      }
+    },
+    "final_augmentation": {
+      "mode": "hybrid_weighted_sampler_plus_synthetic_text",
+      "median_count": 803,
+      "trigger_threshold": 241,
+      "classes": {
+        "self_direction": {
+          "original": 2360,
+          "target": 2360,
+          "synthetic_added": 0
+        },
+        "stimulation": {
+          "original": 902,
+          "target": 902,
+          "synthetic_added": 0
+        },
+        "hedonism": {
+          "original": 1541,
+          "target": 1541,
+          "synthetic_added": 0
+        },
+        "achievement": {
+          "original": 538,
+          "target": 538,
+          "synthetic_added": 0
+        },
+        "power": {
+          "original": 247,
+          "target": 247,
+          "synthetic_added": 0
+        },
+        "security": {
+          "original": 705,
+          "target": 705,
+          "synthetic_added": 0
+        },
+        "conformity": {
+          "original": 1777,
+          "target": 1777,
+          "synthetic_added": 0
+        },
+        "tradition": {
+          "original": 55,
+          "target": 69,
+          "synthetic_added": 14
+        },
+        "benevolence": {
+          "original": 1243,
+          "target": 1243,
+          "synthetic_added": 0
+        },
+        "universalism": {
+          "original": 101,
+          "target": 127,
+          "synthetic_added": 26
+        }
+      }
+    },
+    "weighted_sampler": true
+  },
+  "changes": {
+    "architecture": "BERT + semantic Schwartz prototypes + label-wise evidence attention + soft higher-order Schwartz auxiliary head; relational Transformer removed",
+    "pooling": "learnable last-4-layer masked-mean token mixing",
+    "graph": "initial value nodes are pooled directly without relation-biased label-to-label Transformer interaction",
+    "fusion": "initial-node pooling + sample-adaptive fusion of base, pooled-node, prototype, label-wise, and higher-order logits",
+    "value_regularizer": {
+      "method": "target_similarity_matrix",
+      "weight": 0.024336,
+      "hard_targets": {
+        "conformity__benevolence": -0.05,
+        "conformity__hedonism": -0.15,
+        "benevolence__hedonism": 0.0,
+        "conformity__security": 0.15,
+        "conformity__tradition": 0.15
+      }
+    },
+    "confusion_margin_loss": {
+      "enabled": false,
+      "weight": 0.0,
+      "margin": 0.5,
+      "hard_negative_map": {
+        "conformity": [
+          "benevolence",
+          "hedonism"
+        ],
+        "benevolence": [
+          "conformity"
+        ],
+        "hedonism": [
+          "conformity"
+        ]
+      }
+    },
+    "hard_triad_sampler": {
+      "enabled": false,
+      "hard_triad_classes": [
+        "hedonism",
+        "conformity",
+        "benevolence"
+      ],
+      "triad_boost": 1.0,
+      "conformity_boost": 1.0
+    },
+    "fgm": {
+      "enabled": true,
+      "epsilon": 0.204652,
+      "embedding_name": "word_embeddings"
+    },
+    "final_retraining": {
+      "best_epoch": 8,
+      "final_epochs": 8,
+      "epoch_buffer": 0,
+      "min_epochs": 8
+    },
+    "true_final_retraining_on_all_X_tr": true,
+    "kfold_used": false,
+    "search_integration": "PSO search skipped; previously selected best PSO configuration applied directly",
+    "step98_architecture_flags": {
+      "semantic_label_prototypes": true,
+      "labelwise_cross_attention": true,
+      "higher_order_aux_head": true,
+      "semantic_proto_mix_init": 0.35,
+      "labelwise_mix_init": 0.2,
+      "higher_aux_weight": 0.12,
+      "higher_logit_mix": 0.08,
+      "relation_graph_transformer": false,
+      "relation_num_layers": 0,
+      "relation_num_heads": 0,
+      "relation_dropout": 0.0,
+      "sample_dynamic_fusion": true,
+      "dynamic_fusion_channels": 5
+    }
+  }
+}

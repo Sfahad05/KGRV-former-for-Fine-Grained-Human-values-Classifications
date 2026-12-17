@@ -1,0 +1,16 @@
+                precision    recall  f1-score   support
+
+self direction     0.8759    0.9137    0.8944       417
+   stimulation     0.8323    0.8742    0.8528       159
+      hedonism     0.7401    0.7537    0.7468       272
+   achievement     0.7386    0.6842    0.7104        95
+         power     0.8372    0.8372    0.8372        43
+      security     0.7803    0.8240    0.8016       125
+    conformity     0.6780    0.6390    0.6579       313
+     tradition     1.0000    0.7000    0.8235        10
+   benevolence     0.7204    0.6941    0.7070       219
+  universalism     1.0000    0.8889    0.9412        18
+
+      accuracy                         0.7804      1671
+     macro avg     0.8203    0.7809    0.7973      1671
+  weighted avg     0.7783    0.7804    0.7787      1671
