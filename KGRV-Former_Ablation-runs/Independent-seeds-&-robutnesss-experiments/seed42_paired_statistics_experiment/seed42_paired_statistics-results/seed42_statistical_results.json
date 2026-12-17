@@ -1,0 +1,153 @@
+{
+  "analysis": {
+    "seed": 42,
+    "n_test": 1671,
+    "primary_metric": "macro-F1",
+    "secondary_metric": "accuracy",
+    "paired_approximate_randomization_permutations": 100000,
+    "paired_bootstrap_resamples": 20000,
+    "cluster_sensitivity_bootstrap_resamples": 20000,
+    "cluster_sensitivity_permutations": 100000,
+    "confidence_interval": "percentile 95% (2.5th, 97.5th)",
+    "holm_correction": "Applied separately across the two KGRV-Former pairwise comparisons for macro-F1 and accuracy.",
+    "random_seeds": {
+      "bootstrap": 20261204,
+      "permutation": 20261214
+    }
+  },
+  "model_metrics": [
+    {
+      "model": "Standard BERT",
+      "n_test": 1671,
+      "correct": 1267,
+      "accuracy": 0.758228605625374,
+      "accuracy_ci95_low": 0.7378815080789947,
+      "accuracy_ci95_high": 0.7779772591262717,
+      "macro_f1": 0.7716340089297973,
+      "macro_f1_ci95_low": 0.7332300305121422,
+      "macro_f1_ci95_high": 0.802036114981235,
+      "weighted_f1": 0.7575183566162221
+    },
+    {
+      "model": "Controlled BERT",
+      "n_test": 1671,
+      "correct": 1317,
+      "accuracy": 0.7881508078994613,
+      "accuracy_ci95_low": 0.7690005984440454,
+      "accuracy_ci95_high": 0.8067025733093955,
+      "macro_f1": 0.7917917144710209,
+      "macro_f1_ci95_low": 0.7552644115941708,
+      "macro_f1_ci95_high": 0.8202519927822983,
+      "weighted_f1": 0.7850710642989496
+    },
+    {
+      "model": "KGRV-Former",
+      "n_test": 1671,
+      "correct": 1316,
+      "accuracy": 0.7875523638539796,
+      "accuracy_ci95_low": 0.7684021543985637,
+      "accuracy_ci95_high": 0.8061041292639138,
+      "macro_f1": 0.8052425047589992,
+      "macro_f1_ci95_low": 0.7725916966099599,
+      "macro_f1_ci95_high": 0.8308220716643133,
+      "weighted_f1": 0.7864857342183953
+    }
+  ],
+  "paired_comparisons": [
+    {
+      "comparison": "KGRV-Former vs Controlled BERT",
+      "macro_f1_difference_A_minus_B": 0.013450790287978243,
+      "macro_f1_difference_pp": 1.3450790287978243,
+      "paired_stratified_bootstrap_ci95_low_pp": -0.3448165988127677,
+      "paired_stratified_bootstrap_ci95_high_pp": 3.5604167586762574,
+      "approx_randomization_p_raw": 0.17795822041779583,
+      "approx_randomization_p_holm": 0.17795822041779583,
+      "accuracy_difference_A_minus_B": -0.0005984440454817053,
+      "accuracy_difference_pp": -0.05984440454817053,
+      "paired_stratified_accuracy_ci95_low_pp": -1.4362657091561926,
+      "paired_stratified_accuracy_ci95_high_pp": 1.3165769000598404,
+      "mcnemar_exact_p_raw": 1.0,
+      "mcnemar_exact_p_holm": 1.0,
+      "A_only_correct": 68,
+      "B_only_correct": 69,
+      "discordant_pairs": 137,
+      "cluster_bootstrap_macro_ci95_low_pp": -0.3758601707066994,
+      "cluster_bootstrap_macro_ci95_high_pp": 3.714237455239295,
+      "cluster_macro_randomization_p_raw": 0.17573824261757381,
+      "cluster_macro_randomization_p_holm": 0.17573824261757381,
+      "cluster_bootstrap_accuracy_ci95_low_pp": -1.4449127031908482,
+      "cluster_bootstrap_accuracy_ci95_high_pp": 1.3150029886431547,
+      "cluster_accuracy_randomization_p_raw": 1.0,
+      "cluster_accuracy_randomization_p_holm": 1.0
+    },
+    {
+      "comparison": "KGRV-Former vs Standard BERT",
+      "macro_f1_difference_A_minus_B": 0.03360849582920189,
+      "macro_f1_difference_pp": 3.360849582920189,
+      "paired_stratified_bootstrap_ci95_low_pp": 1.3671079000385185,
+      "paired_stratified_bootstrap_ci95_high_pp": 5.761015417619001,
+      "approx_randomization_p_raw": 0.0007099929000709993,
+      "approx_randomization_p_holm": 0.0014199858001419986,
+      "accuracy_difference_A_minus_B": 0.029323758228605667,
+      "accuracy_difference_pp": 2.9323758228605667,
+      "paired_stratified_accuracy_ci95_low_pp": 1.376421304608022,
+      "paired_stratified_accuracy_ci95_high_pp": 4.4883303411131115,
+      "mcnemar_exact_p_raw": 0.00030850851504944513,
+      "mcnemar_exact_p_holm": 0.0006170170300988903,
+      "A_only_correct": 114,
+      "B_only_correct": 65,
+      "discordant_pairs": 179,
+      "cluster_bootstrap_macro_ci95_low_pp": 1.298696780752739,
+      "cluster_bootstrap_macro_ci95_high_pp": 5.938880554462696,
+      "cluster_macro_randomization_p_raw": 0.0008099919000809992,
+      "cluster_macro_randomization_p_holm": 0.0016199838001619985,
+      "cluster_bootstrap_accuracy_ci95_low_pp": 1.3205282112845218,
+      "cluster_bootstrap_accuracy_ci95_high_pp": 4.507211538461531,
+      "cluster_accuracy_randomization_p_raw": 0.00033999660003399966,
+      "cluster_accuracy_randomization_p_holm": 0.0006799932000679993
+    }
+  ],
+  "data_audit": {
+    "seed": 42,
+    "test_size": 1671,
+    "models": [
+      "Controlled BERT",
+      "KGRV-Former",
+      "Standard BERT"
+    ],
+    "test_index_hashes_match": true,
+    "ordered_test_indices_identical": true,
+    "ordered_review_hashes_identical": true,
+    "ordered_true_labels_identical": true,
+    "unique_test_indices": 1671,
+    "unique_review_hashes": 1638,
+    "duplicate_review_hash_groups": 28,
+    "rows_in_duplicate_hash_groups": 61,
+    "duplicate_hash_groups_with_conflicting_true_labels": 5,
+    "duplicate_text_prediction_consistency": {
+      "Standard_BERT_prediction_unique_count": 28,
+      "Controlled_BERT_prediction_unique_count": 28,
+      "KGRV_Former_prediction_unique_count": 28
+    },
+    "source_members": {
+      "Controlled BERT": {
+        "input_path": "/root/.ssh/Jupyter_SVS-BERT/Seed42_Statistical_Analysis/controlled_bert_seed42_export",
+        "input_type": "directory",
+        "prediction_csv": "seed42_test_predictions.csv",
+        "metadata_json": "seed42_prediction_export_metadata.json"
+      },
+      "KGRV-Former": {
+        "input_path": "/root/.ssh/Jupyter_SVS-BERT/Seed42_Statistical_Analysis/kgrv_seed42_export",
+        "input_type": "directory",
+        "prediction_csv": "seed42_test_predictions.csv",
+        "metadata_json": "seed42_prediction_export_metadata.json"
+      },
+      "Standard BERT": {
+        "input_path": "/root/.ssh/Jupyter_SVS-BERT/Seed42_Statistical_Analysis/standard_bert_seed42_export",
+        "input_type": "directory",
+        "prediction_csv": "standard_bert_seed42_original_predictions.csv",
+        "metadata_json": "standard_bert_seed42_export_metadata.json"
+      }
+    }
+  }
+}

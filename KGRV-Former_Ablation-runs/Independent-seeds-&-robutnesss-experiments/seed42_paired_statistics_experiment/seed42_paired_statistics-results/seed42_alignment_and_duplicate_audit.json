@@ -1,0 +1,43 @@
+{
+  "seed": 42,
+  "test_size": 1671,
+  "models": [
+    "Controlled BERT",
+    "KGRV-Former",
+    "Standard BERT"
+  ],
+  "test_index_hashes_match": true,
+  "ordered_test_indices_identical": true,
+  "ordered_review_hashes_identical": true,
+  "ordered_true_labels_identical": true,
+  "unique_test_indices": 1671,
+  "unique_review_hashes": 1638,
+  "duplicate_review_hash_groups": 28,
+  "rows_in_duplicate_hash_groups": 61,
+  "duplicate_hash_groups_with_conflicting_true_labels": 5,
+  "duplicate_text_prediction_consistency": {
+    "Standard_BERT_prediction_unique_count": 28,
+    "Controlled_BERT_prediction_unique_count": 28,
+    "KGRV_Former_prediction_unique_count": 28
+  },
+  "source_members": {
+    "Controlled BERT": {
+      "input_path": "/root/.ssh/Jupyter_SVS-BERT/Seed42_Statistical_Analysis/controlled_bert_seed42_export",
+      "input_type": "directory",
+      "prediction_csv": "seed42_test_predictions.csv",
+      "metadata_json": "seed42_prediction_export_metadata.json"
+    },
+    "KGRV-Former": {
+      "input_path": "/root/.ssh/Jupyter_SVS-BERT/Seed42_Statistical_Analysis/kgrv_seed42_export",
+      "input_type": "directory",
+      "prediction_csv": "seed42_test_predictions.csv",
+      "metadata_json": "seed42_prediction_export_metadata.json"
+    },
+    "Standard BERT": {
+      "input_path": "/root/.ssh/Jupyter_SVS-BERT/Seed42_Statistical_Analysis/standard_bert_seed42_export",
+      "input_type": "directory",
+      "prediction_csv": "standard_bert_seed42_original_predictions.csv",
+      "metadata_json": "standard_bert_seed42_export_metadata.json"
+    }
+  }
+}

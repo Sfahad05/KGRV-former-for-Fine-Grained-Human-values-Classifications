@@ -1,0 +1,4 @@
+model,rows,unique_test_index,unique_row_id,missing_cells,same_test_index_order_as_KGRV,same_review_hash_order_as_KGRV,same_y_true_order_as_KGRV,unique_review_hashes,rows_in_repeated_hash_groups,metadata_test_index_hash
+Controlled BERT,1671,1671,1671,0,True,True,True,1638,61,d6dd328644124483786d502809cfcc0c07f9d7787439a6f7ad0701fbba74e44e
+KGRV-Former,1671,1671,1671,0,True,True,True,1638,61,d6dd328644124483786d502809cfcc0c07f9d7787439a6f7ad0701fbba74e44e
+Standard BERT,1671,1671,1671,0,True,True,True,1638,61,d6dd328644124483786d502809cfcc0c07f9d7787439a6f7ad0701fbba74e44e

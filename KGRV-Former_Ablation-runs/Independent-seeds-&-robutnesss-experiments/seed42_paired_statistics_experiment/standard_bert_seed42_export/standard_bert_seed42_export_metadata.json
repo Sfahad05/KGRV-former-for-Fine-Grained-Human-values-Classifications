@@ -1,0 +1,38 @@
+{
+  "model_name": "Standard BERT",
+  "seed": 42,
+  "training_performed": false,
+  "checkpoint_directory": "/Users/zhang/1st_PaperDL_models/HumVDet Project/Ensemble_techniques/bert_best_cv",
+  "tokenizer_directory": "/Users/zhang/1st_PaperDL_models/HumVDet Project/Ensemble_techniques/bert_best_cv",
+  "dataset_file": "/Users/zhang/1st_PaperDL_models/HumVDet Project/Ensemble_techniques/newextendeddataset.csv",
+  "dataset_sha256": "fecbf2578fc0754be424f4882aed8d7eeb73af1bcb3382676258c4f4da6e090e",
+  "filtered_dataset_rows": 11140,
+  "test_size_fraction": 0.15,
+  "n_test": 1671,
+  "test_index_sha256_in_evaluation_order": "d6dd328644124483786d502809cfcc0c07f9d7787439a6f7ad0701fbba74e44e",
+  "label_order": [
+    "self direction",
+    "stimulation",
+    "hedonism",
+    "achievement",
+    "power",
+    "security",
+    "conformity",
+    "tradition",
+    "benevolence",
+    "universalism"
+  ],
+  "max_length": 128,
+  "batch_size": 16,
+  "device": "mps",
+  "prediction_file": "standard_bert_seed42_original_predictions.csv",
+  "columns": [
+    "row_id",
+    "test_index",
+    "review_hash",
+    "y_true",
+    "y_pred"
+  ],
+  "review_hash_definition": "SHA-256 of whitespace-normalized source review text; missing values normalized to 'none'.",
+  "split_definition": "train_test_split(texts, labels, filtered_row_indices, test_size=0.15, random_state=42, stratify=labels)"
+}

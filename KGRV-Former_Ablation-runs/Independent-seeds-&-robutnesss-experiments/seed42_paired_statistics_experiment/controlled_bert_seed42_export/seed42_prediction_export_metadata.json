@@ -1,0 +1,23 @@
+{
+  "model_name": "Controlled BERT",
+  "seed": 42,
+  "test_size_fraction": 0.15,
+  "n_dataset_rows": 11140,
+  "n_test": 1671,
+  "test_index_sha256_in_evaluation_order": "d6dd328644124483786d502809cfcc0c07f9d7787439a6f7ad0701fbba74e44e",
+  "label_order": [
+    "self_direction",
+    "stimulation",
+    "hedonism",
+    "achievement",
+    "power",
+    "security",
+    "conformity",
+    "tradition",
+    "benevolence",
+    "universalism"
+  ],
+  "prediction_file": "seed42_test_predictions.csv",
+  "review_hash_definition": "SHA-256 of clean_text(review), using the source text associated with each test row.",
+  "note": "Export-only addition. No model architecture, split settings, training procedure, or evaluation predictions were modified."
+}
