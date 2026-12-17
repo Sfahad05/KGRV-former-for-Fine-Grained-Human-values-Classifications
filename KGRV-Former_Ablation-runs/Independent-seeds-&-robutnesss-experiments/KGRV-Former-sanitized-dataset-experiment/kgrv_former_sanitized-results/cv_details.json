@@ -1,0 +1,584 @@
+{
+  "folds": [
+    {
+      "fold": 1,
+      "best_summary": {
+        "best_epoch": 8,
+        "best_macro_f1": 0.7861844013927463,
+        "best_weighted_f1": 0.784223409505018,
+        "best_accuracy": 0.7878787878787878
+      },
+      "augmentation": {
+        "mode": "hybrid_weighted_sampler_plus_synthetic_text",
+        "median_count": 607,
+        "trigger_threshold": 182,
+        "classes": {
+          "self_direction": {
+            "original": 1729,
+            "target": 1729,
+            "synthetic_added": 0
+          },
+          "stimulation": {
+            "original": 687,
+            "target": 687,
+            "synthetic_added": 0
+          },
+          "hedonism": {
+            "original": 1051,
+            "target": 1051,
+            "synthetic_added": 0
+          },
+          "achievement": {
+            "original": 330,
+            "target": 330,
+            "synthetic_added": 0
+          },
+          "power": {
+            "original": 176,
+            "target": 182,
+            "synthetic_added": 6
+          },
+          "security": {
+            "original": 528,
+            "target": 528,
+            "synthetic_added": 0
+          },
+          "conformity": {
+            "original": 1227,
+            "target": 1227,
+            "synthetic_added": 0
+          },
+          "tradition": {
+            "original": 39,
+            "target": 49,
+            "synthetic_added": 10
+          },
+          "benevolence": {
+            "original": 753,
+            "target": 753,
+            "synthetic_added": 0
+          },
+          "universalism": {
+            "original": 79,
+            "target": 99,
+            "synthetic_added": 20
+          }
+        }
+      },
+      "history": [
+        {
+          "accuracy": 0.583030303030303,
+          "macro_f1": 0.5879971328452207,
+          "weighted_f1": 0.5758549928226053,
+          "loss": 0.3996857272254096
+        },
+        {
+          "accuracy": 0.7290909090909091,
+          "macro_f1": 0.7284649149011176,
+          "weighted_f1": 0.7238840575241489,
+          "loss": 0.30202098658695314
+        },
+        {
+          "accuracy": 0.7581818181818182,
+          "macro_f1": 0.7488057246628883,
+          "weighted_f1": 0.754944978404186,
+          "loss": 0.3011074481163048
+        },
+        {
+          "accuracy": 0.7654545454545455,
+          "macro_f1": 0.7654061801197599,
+          "weighted_f1": 0.7616712672888489,
+          "loss": 0.2895262687318567
+        },
+        {
+          "accuracy": 0.7739393939393939,
+          "macro_f1": 0.7692824447522748,
+          "weighted_f1": 0.7721152890700296,
+          "loss": 0.2834897406651202
+        },
+        {
+          "accuracy": 0.7793939393939394,
+          "macro_f1": 0.7778819208809236,
+          "weighted_f1": 0.7763283882675976,
+          "loss": 0.29409726892692456
+        },
+        {
+          "accuracy": 0.7836363636363637,
+          "macro_f1": 0.7789578170148711,
+          "weighted_f1": 0.7803904047019226,
+          "loss": 0.2943413582976889
+        },
+        {
+          "accuracy": 0.7878787878787878,
+          "macro_f1": 0.7861844013927463,
+          "weighted_f1": 0.784223409505018,
+          "loss": 0.30741638486871975
+        }
+      ]
+    },
+    {
+      "fold": 2,
+      "best_summary": {
+        "best_epoch": 8,
+        "best_macro_f1": 0.7835556073691032,
+        "best_weighted_f1": 0.7877916950356777,
+        "best_accuracy": 0.7909090909090909
+      },
+      "augmentation": {
+        "mode": "hybrid_weighted_sampler_plus_synthetic_text",
+        "median_count": 608,
+        "trigger_threshold": 182,
+        "classes": {
+          "self_direction": {
+            "original": 1728,
+            "target": 1728,
+            "synthetic_added": 0
+          },
+          "stimulation": {
+            "original": 687,
+            "target": 687,
+            "synthetic_added": 0
+          },
+          "hedonism": {
+            "original": 1051,
+            "target": 1051,
+            "synthetic_added": 0
+          },
+          "achievement": {
+            "original": 329,
+            "target": 329,
+            "synthetic_added": 0
+          },
+          "power": {
+            "original": 176,
+            "target": 182,
+            "synthetic_added": 6
+          },
+          "security": {
+            "original": 529,
+            "target": 529,
+            "synthetic_added": 0
+          },
+          "conformity": {
+            "original": 1228,
+            "target": 1228,
+            "synthetic_added": 0
+          },
+          "tradition": {
+            "original": 39,
+            "target": 49,
+            "synthetic_added": 10
+          },
+          "benevolence": {
+            "original": 753,
+            "target": 753,
+            "synthetic_added": 0
+          },
+          "universalism": {
+            "original": 79,
+            "target": 99,
+            "synthetic_added": 20
+          }
+        }
+      },
+      "history": [
+        {
+          "accuracy": 0.6963636363636364,
+          "macro_f1": 0.6874355573099434,
+          "weighted_f1": 0.6852813345358728,
+          "loss": 0.32097588155580603
+        },
+        {
+          "accuracy": 0.7272727272727273,
+          "macro_f1": 0.7270854212720649,
+          "weighted_f1": 0.7177815786049445,
+          "loss": 0.29695285849525155
+        },
+        {
+          "accuracy": 0.7684848484848484,
+          "macro_f1": 0.7712050568890322,
+          "weighted_f1": 0.7647428968438323,
+          "loss": 0.2894169228232425
+        },
+        {
+          "accuracy": 0.7757575757575758,
+          "macro_f1": 0.7712370396752404,
+          "weighted_f1": 0.7686476823403017,
+          "loss": 0.2872510944371638
+        },
+        {
+          "accuracy": 0.7733333333333333,
+          "macro_f1": 0.7683698989174264,
+          "weighted_f1": 0.7697688884593528,
+          "loss": 0.2860329324280582
+        },
+        {
+          "accuracy": 0.7830303030303031,
+          "macro_f1": 0.7720262759017136,
+          "weighted_f1": 0.7780565807928441,
+          "loss": 0.30528283180390003
+        },
+        {
+          "accuracy": 0.7842424242424243,
+          "macro_f1": 0.7744018549445824,
+          "weighted_f1": 0.7804654224276085,
+          "loss": 0.3050539753791215
+        },
+        {
+          "accuracy": 0.7909090909090909,
+          "macro_f1": 0.7835556073691032,
+          "weighted_f1": 0.7877916950356777,
+          "loss": 0.2975135603244754
+        }
+      ]
+    },
+    {
+      "fold": 3,
+      "best_summary": {
+        "best_epoch": 7,
+        "best_macro_f1": 0.7710355188432025,
+        "best_weighted_f1": 0.7801852276480746,
+        "best_accuracy": 0.7824242424242425
+      },
+      "augmentation": {
+        "mode": "hybrid_weighted_sampler_plus_synthetic_text",
+        "median_count": 608,
+        "trigger_threshold": 182,
+        "classes": {
+          "self_direction": {
+            "original": 1729,
+            "target": 1729,
+            "synthetic_added": 0
+          },
+          "stimulation": {
+            "original": 688,
+            "target": 688,
+            "synthetic_added": 0
+          },
+          "hedonism": {
+            "original": 1051,
+            "target": 1051,
+            "synthetic_added": 0
+          },
+          "achievement": {
+            "original": 329,
+            "target": 329,
+            "synthetic_added": 0
+          },
+          "power": {
+            "original": 176,
+            "target": 182,
+            "synthetic_added": 6
+          },
+          "security": {
+            "original": 529,
+            "target": 529,
+            "synthetic_added": 0
+          },
+          "conformity": {
+            "original": 1227,
+            "target": 1227,
+            "synthetic_added": 0
+          },
+          "tradition": {
+            "original": 39,
+            "target": 49,
+            "synthetic_added": 10
+          },
+          "benevolence": {
+            "original": 753,
+            "target": 753,
+            "synthetic_added": 0
+          },
+          "universalism": {
+            "original": 78,
+            "target": 98,
+            "synthetic_added": 20
+          }
+        }
+      },
+      "history": [
+        {
+          "accuracy": 0.6666666666666666,
+          "macro_f1": 0.6831849139953213,
+          "weighted_f1": 0.6525546879416714,
+          "loss": 0.3430638874066625
+        },
+        {
+          "accuracy": 0.72,
+          "macro_f1": 0.72374578978907,
+          "weighted_f1": 0.7176240103105668,
+          "loss": 0.3079711334500912
+        },
+        {
+          "accuracy": 0.7412121212121212,
+          "macro_f1": 0.7404175261673884,
+          "weighted_f1": 0.7380892188511299,
+          "loss": 0.3192229020062852
+        },
+        {
+          "accuracy": 0.7648484848484849,
+          "macro_f1": 0.7515072993181794,
+          "weighted_f1": 0.7611030811916756,
+          "loss": 0.30857038112798174
+        },
+        {
+          "accuracy": 0.7660606060606061,
+          "macro_f1": 0.75691947917597,
+          "weighted_f1": 0.7624271574107947,
+          "loss": 0.3174436622915637
+        },
+        {
+          "accuracy": 0.7751515151515151,
+          "macro_f1": 0.7647358894580261,
+          "weighted_f1": 0.7700335955762996,
+          "loss": 0.3211797955243484
+        },
+        {
+          "accuracy": 0.7824242424242425,
+          "macro_f1": 0.7710355188432025,
+          "weighted_f1": 0.7801852276480746,
+          "loss": 0.33029911933457795
+        },
+        {
+          "accuracy": 0.7781818181818182,
+          "macro_f1": 0.7704606615651293,
+          "weighted_f1": 0.7761802005668904,
+          "loss": 0.3316440616288911
+        }
+      ]
+    },
+    {
+      "fold": 4,
+      "best_summary": {
+        "best_epoch": 7,
+        "best_macro_f1": 0.7924793345338798,
+        "best_weighted_f1": 0.7733678360467657,
+        "best_accuracy": 0.7763636363636364
+      },
+      "augmentation": {
+        "mode": "hybrid_weighted_sampler_plus_synthetic_text",
+        "median_count": 608,
+        "trigger_threshold": 182,
+        "classes": {
+          "self_direction": {
+            "original": 1729,
+            "target": 1729,
+            "synthetic_added": 0
+          },
+          "stimulation": {
+            "original": 687,
+            "target": 687,
+            "synthetic_added": 0
+          },
+          "hedonism": {
+            "original": 1052,
+            "target": 1052,
+            "synthetic_added": 0
+          },
+          "achievement": {
+            "original": 330,
+            "target": 330,
+            "synthetic_added": 0
+          },
+          "power": {
+            "original": 176,
+            "target": 182,
+            "synthetic_added": 6
+          },
+          "security": {
+            "original": 529,
+            "target": 529,
+            "synthetic_added": 0
+          },
+          "conformity": {
+            "original": 1227,
+            "target": 1227,
+            "synthetic_added": 0
+          },
+          "tradition": {
+            "original": 39,
+            "target": 49,
+            "synthetic_added": 10
+          },
+          "benevolence": {
+            "original": 752,
+            "target": 752,
+            "synthetic_added": 0
+          },
+          "universalism": {
+            "original": 78,
+            "target": 98,
+            "synthetic_added": 20
+          }
+        }
+      },
+      "history": [
+        {
+          "accuracy": 0.683030303030303,
+          "macro_f1": 0.6998340497813361,
+          "weighted_f1": 0.6731730895174176,
+          "loss": 0.3319149815661896
+        },
+        {
+          "accuracy": 0.7351515151515151,
+          "macro_f1": 0.7504511809320135,
+          "weighted_f1": 0.7302231274751553,
+          "loss": 0.30340295119418037
+        },
+        {
+          "accuracy": 0.7375757575757576,
+          "macro_f1": 0.753170902907818,
+          "weighted_f1": 0.7319106373420551,
+          "loss": 0.3164677570623476
+        },
+        {
+          "accuracy": 0.7545454545454545,
+          "macro_f1": 0.765171268982476,
+          "weighted_f1": 0.7499007751484492,
+          "loss": 0.3103217987910561
+        },
+        {
+          "accuracy": 0.7648484848484849,
+          "macro_f1": 0.7777006482441345,
+          "weighted_f1": 0.763110431485511,
+          "loss": 0.3083916782325017
+        },
+        {
+          "accuracy": 0.7654545454545455,
+          "macro_f1": 0.7749087362839182,
+          "weighted_f1": 0.7577703676471355,
+          "loss": 0.32875929029595446
+        },
+        {
+          "accuracy": 0.7763636363636364,
+          "macro_f1": 0.7924793345338798,
+          "weighted_f1": 0.7733678360467657,
+          "loss": 0.31032648344258756
+        },
+        {
+          "accuracy": 0.7721212121212121,
+          "macro_f1": 0.7836767982826475,
+          "weighted_f1": 0.7691244733079012,
+          "loss": 0.3149652061039123
+        }
+      ]
+    },
+    {
+      "fold": 5,
+      "best_summary": {
+        "best_epoch": 7,
+        "best_macro_f1": 0.8038770438800638,
+        "best_weighted_f1": 0.7779572662085737,
+        "best_accuracy": 0.782292298362644
+      },
+      "augmentation": {
+        "mode": "hybrid_weighted_sampler_plus_synthetic_text",
+        "median_count": 608,
+        "trigger_threshold": 182,
+        "classes": {
+          "self_direction": {
+            "original": 1729,
+            "target": 1729,
+            "synthetic_added": 0
+          },
+          "stimulation": {
+            "original": 687,
+            "target": 687,
+            "synthetic_added": 0
+          },
+          "hedonism": {
+            "original": 1051,
+            "target": 1051,
+            "synthetic_added": 0
+          },
+          "achievement": {
+            "original": 330,
+            "target": 330,
+            "synthetic_added": 0
+          },
+          "power": {
+            "original": 176,
+            "target": 182,
+            "synthetic_added": 6
+          },
+          "security": {
+            "original": 529,
+            "target": 529,
+            "synthetic_added": 0
+          },
+          "conformity": {
+            "original": 1227,
+            "target": 1227,
+            "synthetic_added": 0
+          },
+          "tradition": {
+            "original": 40,
+            "target": 50,
+            "synthetic_added": 10
+          },
+          "benevolence": {
+            "original": 753,
+            "target": 753,
+            "synthetic_added": 0
+          },
+          "universalism": {
+            "original": 78,
+            "target": 98,
+            "synthetic_added": 20
+          }
+        }
+      },
+      "history": [
+        {
+          "accuracy": 0.6779866585809582,
+          "macro_f1": 0.688347545799273,
+          "weighted_f1": 0.6630430808763593,
+          "loss": 0.3284523857820437
+        },
+        {
+          "accuracy": 0.7422680412371134,
+          "macro_f1": 0.7637908167372023,
+          "weighted_f1": 0.7331257551843663,
+          "loss": 0.2990916953354642
+        },
+        {
+          "accuracy": 0.7483323226197696,
+          "macro_f1": 0.7744031701807774,
+          "weighted_f1": 0.7444060780778204,
+          "loss": 0.3097342886570571
+        },
+        {
+          "accuracy": 0.7653123104912067,
+          "macro_f1": 0.7862324365104593,
+          "weighted_f1": 0.7575794763432586,
+          "loss": 0.31948459166403553
+        },
+        {
+          "accuracy": 0.7750151607034567,
+          "macro_f1": 0.7929482451377472,
+          "weighted_f1": 0.7677589164126872,
+          "loss": 0.31649702765803406
+        },
+        {
+          "accuracy": 0.7780473013947847,
+          "macro_f1": 0.7972948907292976,
+          "weighted_f1": 0.7747211660986442,
+          "loss": 0.30497294822752763
+        },
+        {
+          "accuracy": 0.782292298362644,
+          "macro_f1": 0.8038770438800638,
+          "weighted_f1": 0.7779572662085737,
+          "loss": 0.31113980127417523
+        },
+        {
+          "accuracy": 0.7804730139478472,
+          "macro_f1": 0.8037197955004366,
+          "weighted_f1": 0.7774021732239552,
+          "loss": 0.31529147305710303
+        }
+      ]
+    }
+  ]
+}

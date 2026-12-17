@@ -1,0 +1,17 @@
+{
+  "n_test": 1671,
+  "accuracy": 0.7875523638539796,
+  "macro_f1": 0.8052425047589992,
+  "weighted_f1": 0.7864857342183953,
+  "correct": 1316,
+  "incorrect": 355,
+  "mean_top1_confidence": 0.8505435585975647,
+  "mean_entropy": 0.530432403087616,
+  "mean_fusion_weights": {
+    "base_review": 0.02535899728536606,
+    "relational_graph": 0.018406957387924194,
+    "semantic_prototype": 0.8615790009498596,
+    "label_conditioned": 0.015711845830082893,
+    "higher_order": 0.0789431557059288
+  }
+}

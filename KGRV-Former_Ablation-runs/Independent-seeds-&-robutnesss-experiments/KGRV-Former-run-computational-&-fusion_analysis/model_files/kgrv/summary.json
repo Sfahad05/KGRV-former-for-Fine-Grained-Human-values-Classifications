@@ -1,0 +1,304 @@
+{
+  "experiment_name": "VA-G1-FGM v3 Fixed-PSO quick run + Step98 Schwartz relation-biased Graph Transformer",
+  "selected_lr": 5e-05,
+  "selected_search_config": {
+    "lr": 5e-05,
+    "weight_decay": 0.010984,
+    "dropout": 0.084418,
+    "gat_dropout": 0.270805,
+    "contrastive_weight": 0.046682,
+    "value_reg_weight": 0.024336,
+    "graph_mix_init": 0.117678,
+    "fgm_eps": 0.204652,
+    "logit_scale_init": 11.707882
+  },
+  "search_strategy": "fixed_previous_pso_config_no_search",
+  "cv_mean_macro_f1": null,
+  "cv_std_macro_f1": null,
+  "selection_summary": {
+    "best_epoch": 8,
+    "best_macro_f1": 0.827909074071151,
+    "best_weighted_f1": 0.7933570480430037,
+    "best_accuracy": 0.7930306230200633
+  },
+  "val_metrics": {
+    "accuracy": 0.7930306230200633,
+    "macro_f1": 0.827909074071151,
+    "weighted_f1": 0.7933570480430037,
+    "loss": 0.2822280389045467
+  },
+  "test_metrics": {
+    "accuracy": 0.7875523638539796,
+    "macro_f1": 0.8052425047589992,
+    "weighted_f1": 0.7864857342183953,
+    "loss": 0.2868599631961738
+  },
+  "test_metrics_final": {
+    "accuracy": 0.7875523638539796,
+    "macro_f1": 0.8052425047589992,
+    "weighted_f1": 0.7864857342183953,
+    "loss": 0.2868599631961738
+  },
+  "computational_performance": {
+    "model": "Full KGRV-Former",
+    "device_name": "NVIDIA GeForce RTX 4090",
+    "total_params": 112250743,
+    "trainable_params": 112250743,
+    "checkpoint_path": "outputs/Full_KGRV-former_with_compute_metrics/kgrv_former_final_state_dict.pt",
+    "checkpoint_size_mib": 428.3458595275879,
+    "training_time_definition": "Final retraining on the complete training pool for the selected number of epochs; CV and epoch-selection runs excluded.",
+    "training_epochs": 8,
+    "training_samples_before_train_only_augmentation": 9469,
+    "training_time_seconds": 1002.5075009427965,
+    "training_time_minutes": 16.70845834904661,
+    "peak_gpu_memory_allocated_mib": 2498.68408203125,
+    "peak_gpu_memory_reserved_mib": 2658.0,
+    "latency_ms_per_sample": 0.9574524355272369,
+    "latency_ms_per_batch": 7.655038372086186,
+    "throughput_samples_per_second": 1044.4383061695735,
+    "benchmark_samples": 1671,
+    "benchmark_batches": 209,
+    "benchmark_batch_size": 8,
+    "benchmark_repeats": 3,
+    "benchmark_warmup_batches": 10,
+    "benchmark_repeat_elapsed_seconds": [
+      1.6000499539077282,
+      1.5957936979830265,
+      1.6038654074072838
+    ],
+    "maximum_sequence_length": 128,
+    "tokenization_included_in_latency": false,
+    "host_to_device_transfer_included_in_latency": true
+  },
+  "label_order": [
+    "self_direction",
+    "stimulation",
+    "hedonism",
+    "achievement",
+    "power",
+    "security",
+    "conformity",
+    "tradition",
+    "benevolence",
+    "universalism"
+  ],
+  "display_labels": [
+    "self direction",
+    "stimulation",
+    "hedonism",
+    "achievement",
+    "power",
+    "security",
+    "conformity",
+    "tradition",
+    "benevolence",
+    "universalism"
+  ],
+  "lr_results": [
+    {
+      "method": "fixed_previous_pso_config",
+      "note": "PSO search skipped; configuration loaded from previous best PSO run.",
+      "candidate_config": {
+        "lr": 5e-05,
+        "weight_decay": 0.010984,
+        "dropout": 0.084418,
+        "gat_dropout": 0.270805,
+        "contrastive_weight": 0.046682,
+        "value_reg_weight": 0.024336,
+        "graph_mix_init": 0.117678,
+        "fgm_eps": 0.204652,
+        "logit_scale_init": 11.707882
+      }
+    }
+  ],
+  "resampling": {
+    "selection_augmentation": {
+      "mode": "hybrid_weighted_sampler_plus_synthetic_text",
+      "median_count": 723,
+      "trigger_threshold": 217,
+      "classes": {
+        "self_direction": {
+          "original": 2124,
+          "target": 2124,
+          "synthetic_added": 0
+        },
+        "stimulation": {
+          "original": 812,
+          "target": 812,
+          "synthetic_added": 0
+        },
+        "hedonism": {
+          "original": 1387,
+          "target": 1387,
+          "synthetic_added": 0
+        },
+        "achievement": {
+          "original": 484,
+          "target": 484,
+          "synthetic_added": 0
+        },
+        "power": {
+          "original": 222,
+          "target": 222,
+          "synthetic_added": 0
+        },
+        "security": {
+          "original": 634,
+          "target": 634,
+          "synthetic_added": 0
+        },
+        "conformity": {
+          "original": 1599,
+          "target": 1599,
+          "synthetic_added": 0
+        },
+        "tradition": {
+          "original": 50,
+          "target": 63,
+          "synthetic_added": 13
+        },
+        "benevolence": {
+          "original": 1119,
+          "target": 1119,
+          "synthetic_added": 0
+        },
+        "universalism": {
+          "original": 91,
+          "target": 114,
+          "synthetic_added": 23
+        }
+      }
+    },
+    "final_augmentation": {
+      "mode": "hybrid_weighted_sampler_plus_synthetic_text",
+      "median_count": 803,
+      "trigger_threshold": 241,
+      "classes": {
+        "self_direction": {
+          "original": 2360,
+          "target": 2360,
+          "synthetic_added": 0
+        },
+        "stimulation": {
+          "original": 902,
+          "target": 902,
+          "synthetic_added": 0
+        },
+        "hedonism": {
+          "original": 1541,
+          "target": 1541,
+          "synthetic_added": 0
+        },
+        "achievement": {
+          "original": 538,
+          "target": 538,
+          "synthetic_added": 0
+        },
+        "power": {
+          "original": 247,
+          "target": 247,
+          "synthetic_added": 0
+        },
+        "security": {
+          "original": 705,
+          "target": 705,
+          "synthetic_added": 0
+        },
+        "conformity": {
+          "original": 1777,
+          "target": 1777,
+          "synthetic_added": 0
+        },
+        "tradition": {
+          "original": 55,
+          "target": 69,
+          "synthetic_added": 14
+        },
+        "benevolence": {
+          "original": 1243,
+          "target": 1243,
+          "synthetic_added": 0
+        },
+        "universalism": {
+          "original": 101,
+          "target": 127,
+          "synthetic_added": 26
+        }
+      }
+    },
+    "weighted_sampler": true
+  },
+  "changes": {
+    "architecture": "BERT + semantic Schwartz prototypes + label-wise evidence attention + soft higher-order Schwartz auxiliary head + relation-biased label Graph Transformer",
+    "pooling": "learnable last-4-layer masked-mean token mixing",
+    "graph": "dense Schwartz relation-biased label Graph Transformer with learned attention bias for self, compatible, same higher-order, opposing, empirical-confusion, and neutral relations",
+    "fusion": "gated residual relation-transformer node update + node logits mixed with direct semantic prototype-classifier logits",
+    "value_regularizer": {
+      "method": "target_similarity_matrix",
+      "weight": 0.024336,
+      "hard_targets": {
+        "conformity__benevolence": -0.05,
+        "conformity__hedonism": -0.15,
+        "benevolence__hedonism": 0.0,
+        "conformity__security": 0.15,
+        "conformity__tradition": 0.15
+      }
+    },
+    "confusion_margin_loss": {
+      "enabled": false,
+      "weight": 0.0,
+      "margin": 0.5,
+      "hard_negative_map": {
+        "conformity": [
+          "benevolence",
+          "hedonism"
+        ],
+        "benevolence": [
+          "conformity"
+        ],
+        "hedonism": [
+          "conformity"
+        ]
+      }
+    },
+    "hard_triad_sampler": {
+      "enabled": false,
+      "hard_triad_classes": [
+        "hedonism",
+        "conformity",
+        "benevolence"
+      ],
+      "triad_boost": 1.0,
+      "conformity_boost": 1.0
+    },
+    "fgm": {
+      "enabled": true,
+      "epsilon": 0.204652,
+      "embedding_name": "word_embeddings"
+    },
+    "final_retraining": {
+      "best_epoch": 8,
+      "final_epochs": 8,
+      "epoch_buffer": 0,
+      "min_epochs": 8
+    },
+    "true_final_retraining_on_all_X_tr": true,
+    "kfold_used": false,
+    "search_integration": "PSO search skipped; previously selected best PSO configuration applied directly",
+    "step98_architecture_flags": {
+      "semantic_label_prototypes": true,
+      "labelwise_cross_attention": true,
+      "higher_order_aux_head": true,
+      "semantic_proto_mix_init": 0.35,
+      "labelwise_mix_init": 0.2,
+      "higher_aux_weight": 0.12,
+      "higher_logit_mix": 0.08,
+      "relation_graph_transformer": true,
+      "relation_num_layers": 2,
+      "relation_num_heads": 4,
+      "relation_dropout": 0.15,
+      "sample_dynamic_fusion": true,
+      "dynamic_fusion_channels": 5
+    }
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "self_direction": {
+    "precision": 0.8689655172413793,
+    "recall": 0.9064748201438849,
+    "f1-score": 0.8873239436619719,
+    "support": 417.0
+  },
+  "stimulation": {
+    "precision": 0.8466257668711656,
+    "recall": 0.8679245283018868,
+    "f1-score": 0.8571428571428571,
+    "support": 159.0
+  },
+  "hedonism": {
+    "precision": 0.7653429602888087,
+    "recall": 0.7794117647058824,
+    "f1-score": 0.7723132969034608,
+    "support": 272.0
+  },
+  "achievement": {
+    "precision": 0.7529411764705882,
+    "recall": 0.6736842105263158,
+    "f1-score": 0.7111111111111111,
+    "support": 95.0
+  },
+  "power": {
+    "precision": 0.8409090909090909,
+    "recall": 0.8604651162790697,
+    "f1-score": 0.8505747126436781,
+    "support": 43.0
+  },
+  "security": {
+    "precision": 0.8429752066115702,
+    "recall": 0.816,
+    "f1-score": 0.8292682926829268,
+    "support": 125.0
+  },
+  "conformity": {
+    "precision": 0.6822742474916388,
+    "recall": 0.6517571884984026,
+    "f1-score": 0.6666666666666666,
+    "support": 313.0
+  },
+  "tradition": {
+    "precision": 1.0,
+    "recall": 0.7,
+    "f1-score": 0.8235294117647058,
+    "support": 10.0
+  },
+  "benevolence": {
+    "precision": 0.7053571428571429,
+    "recall": 0.7214611872146118,
+    "f1-score": 0.7133182844243793,
+    "support": 219.0
+  },
+  "universalism": {
+    "precision": 1.0,
+    "recall": 0.8888888888888888,
+    "f1-score": 0.9411764705882353,
+    "support": 18.0
+  },
+  "accuracy": 0.7875523638539796,
+  "macro avg": {
+    "precision": 0.8305391108741386,
+    "recall": 0.7866067704558942,
+    "f1-score": 0.8052425047589992,
+    "support": 1671.0
+  },
+  "weighted avg": {
+    "precision": 0.7864936325981847,
+    "recall": 0.7875523638539796,
+    "f1-score": 0.7864857342183953,
+    "support": 1671.0
+  }
+}

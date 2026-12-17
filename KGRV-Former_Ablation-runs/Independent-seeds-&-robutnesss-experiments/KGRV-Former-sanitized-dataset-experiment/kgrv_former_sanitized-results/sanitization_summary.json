@@ -1,0 +1,62 @@
+{
+  "input_file": "/root/.ssh/Jupyter_SVS-BERT/Jupyter_SVS-BERT/newextendeddataset.csv",
+  "input_rows": 11140,
+  "raw_exact_duplicate_groups": 635,
+  "raw_exact_removed_rows": 918,
+  "raw_exact_conflicting_label_groups": 264,
+  "raw_exact_tie_groups": 221,
+  "normalized_exact_duplicate_groups_after_raw_dedup": 161,
+  "normalized_exact_removed_rows": 242,
+  "normalized_exact_conflicting_label_groups": 45,
+  "normalized_exact_tie_groups": 33,
+  "near_similarity_method": "character TF-IDF cosine similarity",
+  "near_similarity_threshold": 0.95,
+  "near_char_ngram_range": [
+    3,
+    5
+  ],
+  "near_min_review_characters": 40,
+  "near_min_review_tokens": 8,
+  "near_duplicate_candidate_pairs": 275,
+  "near_duplicate_groups_removed": 275,
+  "near_duplicate_removed_rows": 275,
+  "near_duplicate_conflicting_label_groups": 180,
+  "near_duplicate_tie_groups": 180,
+  "near_candidates_not_merged_by_complete_link": 0,
+  "vectorizer_error": null,
+  "total_removed_rows": 1435,
+  "final_rows": 9705,
+  "deduplication_label_rule": "Within each duplicate group, retain the majority normalized category. If the majority is tied, retain the category of the earliest original row among the tied categories. No new labels are created.",
+  "near_duplicate_grouping_rule": "Character n-gram TF-IDF cosine similarity with complete-link grouping; each review must meet the threshold against every member of its duplicate group.",
+  "before_class_distribution": {
+    "self_direction": 2777,
+    "stimulation": 1061,
+    "hedonism": 1813,
+    "achievement": 633,
+    "power": 290,
+    "security": 830,
+    "conformity": 2090,
+    "tradition": 65,
+    "benevolence": 1462,
+    "universalism": 119
+  },
+  "after_class_distribution": {
+    "self_direction": 2542,
+    "stimulation": 1011,
+    "hedonism": 1546,
+    "achievement": 485,
+    "power": 259,
+    "security": 778,
+    "conformity": 1804,
+    "tradition": 58,
+    "benevolence": 1107,
+    "universalism": 115
+  },
+  "artifacts": {
+    "sanitized_dataset": "outputs/kgrv_former_r2_03_sanitized/sanitized_dataset.csv",
+    "duplicate_audit_pairs": "outputs/kgrv_former_r2_03_sanitized/duplicate_audit_pairs.csv",
+    "near_duplicate_candidates": "outputs/kgrv_former_r2_03_sanitized/near_duplicate_candidates.csv",
+    "class_distribution": "outputs/kgrv_former_r2_03_sanitized/sanitization_class_distribution.csv",
+    "summary": "outputs/kgrv_former_r2_03_sanitized/sanitization_summary.json"
+  }
+}

@@ -1,0 +1,44 @@
+[
+  {
+    "model": "KGRV-Former",
+    "observed": {
+      "accuracy": 0.7875523638539796,
+      "macro_f1": 0.8052425047589992,
+      "weighted_f1": 0.7864857342183953
+    },
+    "expected_from_original_run": {
+      "accuracy": 0.7875523638539796,
+      "macro_f1": 0.8052425047589992,
+      "weighted_f1": 0.7864857342183953,
+      "loss": 0.2868599631961738
+    },
+    "absolute_differences": {
+      "accuracy": 0.0,
+      "macro_f1": 0.0,
+      "weighted_f1": 0.0
+    },
+    "within_1e-4": true,
+    "warning": null
+  },
+  {
+    "model": "Controlled BERT",
+    "observed": {
+      "accuracy": 0.7881508078994613,
+      "macro_f1": 0.7917917144710209,
+      "weighted_f1": 0.7850710642989496
+    },
+    "expected_from_original_run": {
+      "accuracy": 0.7881508078994613,
+      "macro_f1": 0.7917917144710209,
+      "weighted_f1": 0.7850710642989496,
+      "loss": 0.2173781004961598
+    },
+    "absolute_differences": {
+      "accuracy": 0.0,
+      "macro_f1": 0.0,
+      "weighted_f1": 0.0
+    },
+    "within_1e-4": true,
+    "warning": null
+  }
+]

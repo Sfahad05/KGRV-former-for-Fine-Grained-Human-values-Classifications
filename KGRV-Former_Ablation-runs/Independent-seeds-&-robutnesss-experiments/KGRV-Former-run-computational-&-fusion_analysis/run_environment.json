@@ -1,0 +1,14 @@
+{
+  "python": "3.12.3 | packaged by Anaconda, Inc. | (main, May  6 2024, 19:46:43) [GCC 11.2.0]",
+  "torch": "2.11.0+cu130",
+  "transformers": "5.4.0",
+  "device": "cuda",
+  "cuda_available": true,
+  "cuda_device_name": "NVIDIA GeForce RTX 4090",
+  "repeats": 10,
+  "warmup_batches": 10,
+  "end_to_end_batch_sizes": [
+    1,
+    8
+  ]
+}

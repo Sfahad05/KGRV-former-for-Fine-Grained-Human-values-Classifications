@@ -1,0 +1,276 @@
+﻿source_row_i_index_0based,source_row_i_number_1based,source_row_j_index_0based,source_row_j_number_1based,similarity,category_i,category_j,label_match,decision
+6,7,78,79,0.9536401629447937,self direction,self direction,True,merged_and_one_record_removed
+14,15,2278,2279,0.9664342403411865,security,security,True,merged_and_one_record_removed
+15,16,2280,2281,0.9637159109115601,security,security,True,merged_and_one_record_removed
+18,19,2281,2282,0.9613589644432068,security,security,True,merged_and_one_record_removed
+22,23,2284,2285,0.9936398267745972,self direction,self direction,True,merged_and_one_record_removed
+23,24,2287,2288,0.9676082134246826,self direction,self direction,True,merged_and_one_record_removed
+44,45,1053,1054,0.9957275986671448,tradition,stimulation,False,merged_and_one_record_removed
+50,51,1054,1055,0.999485194683075,security,security,True,merged_and_one_record_removed
+52,53,1055,1056,0.9846478700637817,security,security,True,merged_and_one_record_removed
+59,60,1059,1060,0.9955787062644958,security,security,True,merged_and_one_record_removed
+62,63,1191,1192,0.9534890055656433,self direction,self direction,True,merged_and_one_record_removed
+81,82,1207,1208,0.9515473246574402,self direction,self direction,True,merged_and_one_record_removed
+118,119,1005,1006,0.9939119219779968,self direction,self direction,True,merged_and_one_record_removed
+121,122,1007,1008,0.9955783486366272,self direction,self direction,True,merged_and_one_record_removed
+128,129,9260,9261,0.9549161195755005,security,self direction,False,merged_and_one_record_removed
+133,134,631,632,0.9733450412750244,security,security,True,merged_and_one_record_removed
+152,153,1027,1028,1.0,self direction,self direction,True,merged_and_one_record_removed
+153,154,656,657,0.9623532891273499,self direction,self direction,True,merged_and_one_record_removed
+202,203,205,206,0.9675927758216858,self direction,self direction,True,merged_and_one_record_removed
+258,259,1081,1082,0.9587876796722412,self direction,self direction,True,merged_and_one_record_removed
+262,263,1083,1084,0.970168948173523,security,security,True,merged_and_one_record_removed
+271,272,272,273,0.9600065350532532,security,security,True,merged_and_one_record_removed
+279,280,2240,2241,0.982958972454071,self direction,self direction,True,merged_and_one_record_removed
+284,285,1399,1400,0.9685098528862,self direction,self direction,True,merged_and_one_record_removed
+288,289,1708,1709,0.9692475199699402,stimulation,stimulation,True,merged_and_one_record_removed
+302,303,2244,2245,0.9850708842277527,self direction,self direction,True,merged_and_one_record_removed
+310,311,1401,1402,0.963384747505188,security,security,True,merged_and_one_record_removed
+318,319,1868,1869,0.9686478972434998,self direction,self direction,True,merged_and_one_record_removed
+327,328,1879,1880,0.9690001010894775,self direction,self direction,True,merged_and_one_record_removed
+329,330,1880,1881,0.9863521456718445,stimulation,stimulation,True,merged_and_one_record_removed
+345,346,2775,2776,0.9686671495437622,stimulation,stimulation,True,merged_and_one_record_removed
+355,356,3733,3734,0.9503205418586731,stimulation,hedonism,False,merged_and_one_record_removed
+372,373,465,466,0.9997677803039551,stimulation,stimulation,True,merged_and_one_record_removed
+374,375,1842,1843,0.9837044477462769,self direction,self direction,True,merged_and_one_record_removed
+376,377,1843,1844,0.9716322422027588,self direction,self direction,True,merged_and_one_record_removed
+382,383,1846,1847,0.9827083349227905,self direction,self direction,True,merged_and_one_record_removed
+388,389,1849,1850,0.9770521521568298,self direction,self direction,True,merged_and_one_record_removed
+394,395,399,400,0.9743379354476929,self direction,self direction,True,merged_and_one_record_removed
+397,398,401,402,0.9562010765075684,self direction,self direction,True,merged_and_one_record_removed
+398,399,402,403,0.9538681507110596,stimulation,stimulation,True,merged_and_one_record_removed
+412,413,2771,2772,0.9868173003196716,tradition,tradition,True,merged_and_one_record_removed
+429,430,3644,3645,0.9999940991401672,security,conformity,False,merged_and_one_record_removed
+433,434,1287,1288,0.97263503074646,stimulation,stimulation,True,merged_and_one_record_removed
+439,440,2850,2851,0.9789764285087585,stimulation,stimulation,True,merged_and_one_record_removed
+453,454,10427,10428,0.9985177516937256,security,security,True,merged_and_one_record_removed
+455,456,2883,2884,0.9985643029212952,security,hedonism,False,merged_and_one_record_removed
+456,457,1870,1871,0.993062436580658,stimulation,stimulation,True,merged_and_one_record_removed
+457,458,1871,1872,0.9805511236190796,security,security,True,merged_and_one_record_removed
+462,463,2767,2768,0.9575560688972473,stimulation,stimulation,True,merged_and_one_record_removed
+471,472,1364,1365,0.9675087332725525,security,security,True,merged_and_one_record_removed
+474,475,2779,2780,0.9815722107887268,self direction,self direction,True,merged_and_one_record_removed
+481,482,3758,3759,0.9734898209571838,self direction,hedonism,False,merged_and_one_record_removed
+497,498,3772,3773,0.9901679158210754,self direction,conformity,False,merged_and_one_record_removed
+509,510,1749,1750,0.9943386316299438,self direction,self direction,True,merged_and_one_record_removed
+570,571,990,991,0.9768880009651184,security,security,True,merged_and_one_record_removed
+605,606,1063,1064,0.9695340394973755,security,security,True,merged_and_one_record_removed
+613,614,999,1000,0.9828768968582153,self direction,self direction,True,merged_and_one_record_removed
+675,676,1034,1035,0.958276629447937,security,security,True,merged_and_one_record_removed
+676,677,1035,1036,0.9693492650985718,self direction,self direction,True,merged_and_one_record_removed
+699,700,1071,1072,0.9827741980552673,security,security,True,merged_and_one_record_removed
+723,724,1256,1257,0.9518023729324341,security,security,True,merged_and_one_record_removed
+724,725,1257,1258,0.9590098261833191,security,security,True,merged_and_one_record_removed
+754,755,1110,1111,0.9968342185020447,stimulation,stimulation,True,merged_and_one_record_removed
+755,756,1111,1112,0.9553245306015015,tradition,tradition,True,merged_and_one_record_removed
+756,757,1112,1113,0.9707610011100769,security,self direction,False,merged_and_one_record_removed
+769,770,1120,1121,0.955004870891571,self direction,self direction,True,merged_and_one_record_removed
+801,802,1136,1137,0.9564695358276367,self direction,self direction,True,merged_and_one_record_removed
+840,841,843,844,0.9591138958930969,stimulation,stimulation,True,merged_and_one_record_removed
+955,956,1040,1041,0.954459547996521,self direction,self direction,True,merged_and_one_record_removed
+981,982,1185,1186,0.9512041807174683,self direction,self direction,True,merged_and_one_record_removed
+1164,1165,1168,1169,0.9780767560005188,self direction,self direction,True,merged_and_one_record_removed
+1166,1167,1169,1170,0.9621841907501221,self direction,self direction,True,merged_and_one_record_removed
+1167,1168,1170,1171,0.9538273215293884,stimulation,stimulation,True,merged_and_one_record_removed
+1292,1293,2991,2992,0.9646850228309631,security,conformity,False,merged_and_one_record_removed
+1293,1294,3076,3077,0.9775577187538147,self direction,benevolence,False,merged_and_one_record_removed
+1319,1320,1322,1323,0.9822353720664978,self direction,self direction,True,merged_and_one_record_removed
+1336,1337,4234,4235,0.9696648120880127,self direction,benevolence,False,merged_and_one_record_removed
+1342,1343,4290,4291,0.9508892297744751,security,conformity,False,merged_and_one_record_removed
+1343,1344,4303,4304,0.98659348487854,security,achievement,False,merged_and_one_record_removed
+1345,1346,4354,4355,0.9633634090423584,stimulation,achievement,False,merged_and_one_record_removed
+1347,1348,4393,4394,0.9681051969528198,stimulation,benevolence,False,merged_and_one_record_removed
+1353,1354,9784,9785,0.9978445768356323,self direction,power,False,merged_and_one_record_removed
+1354,1355,4588,4589,0.9546751379966736,stimulation,achievement,False,merged_and_one_record_removed
+1359,1360,5058,5059,0.9843125343322754,self direction,conformity,False,merged_and_one_record_removed
+1360,1361,4803,4804,0.976494550704956,self direction,conformity,False,merged_and_one_record_removed
+1393,1394,2320,2321,0.9928134679794312,self direction,self direction,True,merged_and_one_record_removed
+1410,1411,9190,9191,0.993765652179718,self direction,power,False,merged_and_one_record_removed
+1411,1412,9227,9228,0.9962982535362244,self direction,self direction,True,merged_and_one_record_removed
+1427,1428,2220,2221,0.9760159850120544,security,security,True,merged_and_one_record_removed
+1446,1447,5503,5504,0.9735634326934814,security,conformity,False,merged_and_one_record_removed
+1453,1454,5581,5582,0.9605051279067993,self direction,conformity,False,merged_and_one_record_removed
+1456,1457,5583,5584,0.9739469885826111,self direction,achievement,False,merged_and_one_record_removed
+1459,1460,5720,5721,0.980785071849823,self direction,conformity,False,merged_and_one_record_removed
+1463,1464,5736,5737,0.9951874017715454,stimulation,achievement,False,merged_and_one_record_removed
+1465,1466,5743,5744,0.980964720249176,self direction,achievement,False,merged_and_one_record_removed
+1466,1467,9841,9842,0.9646502733230591,stimulation,self direction,False,merged_and_one_record_removed
+1472,1473,5769,5770,0.9742599725723267,self direction,conformity,False,merged_and_one_record_removed
+1473,1474,5774,5775,0.995871901512146,stimulation,benevolence,False,merged_and_one_record_removed
+1478,1479,5789,5790,0.9858773350715637,self direction,conformity,False,merged_and_one_record_removed
+1484,1485,5824,5825,0.9679293632507324,stimulation,benevolence,False,merged_and_one_record_removed
+1495,1496,5929,5930,0.9702993631362915,stimulation,conformity,False,merged_and_one_record_removed
+1496,1497,5936,5937,0.9748154878616333,stimulation,conformity,False,merged_and_one_record_removed
+1497,1498,5942,5943,0.9791594743728638,stimulation,conformity,False,merged_and_one_record_removed
+1500,1501,9871,9872,0.9885902404785156,self direction,self direction,True,merged_and_one_record_removed
+1515,1516,6134,6135,0.9530947208404541,self direction,conformity,False,merged_and_one_record_removed
+1522,1523,6227,6228,0.9802832007408142,stimulation,conformity,False,merged_and_one_record_removed
+1525,1526,6262,6263,0.991820216178894,self direction,conformity,False,merged_and_one_record_removed
+1526,1527,6266,6267,0.9605892300605774,self direction,conformity,False,merged_and_one_record_removed
+1527,1528,6273,6274,0.9702714681625366,stimulation,hedonism,False,merged_and_one_record_removed
+1535,1536,6390,6391,0.9806643724441528,stimulation,conformity,False,merged_and_one_record_removed
+1538,1539,6426,6427,0.9609400629997253,self direction,conformity,False,merged_and_one_record_removed
+1548,1549,6479,6480,0.9605733752250671,stimulation,conformity,False,merged_and_one_record_removed
+1550,1551,6484,6485,0.9842888712882996,self direction,conformity,False,merged_and_one_record_removed
+1551,1552,6500,6501,0.9707686305046082,self direction,conformity,False,merged_and_one_record_removed
+1553,1554,6512,6513,0.9810928106307983,self direction,hedonism,False,merged_and_one_record_removed
+1559,1560,6567,6568,0.9704049229621887,stimulation,benevolence,False,merged_and_one_record_removed
+1563,1564,6584,6585,0.9814634323120117,security,hedonism,False,merged_and_one_record_removed
+1565,1566,9947,9948,0.973004162311554,tradition,tradition,True,merged_and_one_record_removed
+1577,1578,7036,7037,0.9675318002700806,stimulation,conformity,False,merged_and_one_record_removed
+1582,1583,7117,7118,0.9749025106430054,self direction,conformity,False,merged_and_one_record_removed
+1586,1587,7149,7150,0.9908801317214966,security,conformity,False,merged_and_one_record_removed
+1592,1593,7177,7178,0.9641015529632568,self direction,hedonism,False,merged_and_one_record_removed
+1598,1599,7225,7226,0.9777735471725464,security,conformity,False,merged_and_one_record_removed
+1601,1602,11117,11118,0.9748862981796265,stimulation,self direction,False,merged_and_one_record_removed
+1618,1619,10339,10340,0.9870356917381287,stimulation,security,False,merged_and_one_record_removed
+1623,1624,1669,1670,0.9920585751533508,stimulation,stimulation,True,merged_and_one_record_removed
+1624,1625,1670,1671,0.960367739200592,stimulation,stimulation,True,merged_and_one_record_removed
+1627,1628,1676,1677,0.9713883399963379,security,security,True,merged_and_one_record_removed
+1629,1630,1679,1680,0.9779263138771057,stimulation,stimulation,True,merged_and_one_record_removed
+1630,1631,8734,8735,0.9912131428718567,stimulation,conformity,False,merged_and_one_record_removed
+1636,1637,9038,9039,0.9845048785209656,security,self direction,False,merged_and_one_record_removed
+1721,1722,4044,4045,0.9829475283622742,stimulation,benevolence,False,merged_and_one_record_removed
+1722,1723,4293,4294,0.9524335861206055,security,conformity,False,merged_and_one_record_removed
+1723,1724,4297,4298,0.9530229568481445,stimulation,achievement,False,merged_and_one_record_removed
+1726,1727,4309,4310,0.9919309020042419,security,achievement,False,merged_and_one_record_removed
+1727,1728,4315,4316,0.9793797731399536,self direction,achievement,False,merged_and_one_record_removed
+1729,1730,4455,4456,0.9722225069999695,self direction,conformity,False,merged_and_one_record_removed
+1730,1731,4232,4233,0.9898532032966614,stimulation,hedonism,False,merged_and_one_record_removed
+1737,1738,4384,4385,0.9881121516227722,stimulation,hedonism,False,merged_and_one_record_removed
+1738,1739,4412,4413,0.9800844192504883,stimulation,benevolence,False,merged_and_one_record_removed
+1740,1741,4283,4284,0.9879400134086609,security,hedonism,False,merged_and_one_record_removed
+1744,1745,4246,4247,0.9772496819496155,stimulation,hedonism,False,merged_and_one_record_removed
+1750,1751,3803,3804,0.9660953879356384,self direction,hedonism,False,merged_and_one_record_removed
+1758,1759,10856,10857,0.9860204458236694,security,self direction,False,merged_and_one_record_removed
+1763,1764,10864,10865,0.9958405494689941,security,security,True,merged_and_one_record_removed
+1766,1767,3891,3892,0.9748314619064331,self direction,conformity,False,merged_and_one_record_removed
+1772,1773,5188,5189,0.960679292678833,stimulation,benevolence,False,merged_and_one_record_removed
+1787,1788,3252,3253,0.9512583017349243,security,hedonism,False,merged_and_one_record_removed
+1788,1789,3254,3255,0.9960095882415771,stimulation,hedonism,False,merged_and_one_record_removed
+1790,1791,10625,10626,0.9739904403686523,security,self direction,False,merged_and_one_record_removed
+1791,1792,10630,10631,0.9745753407478333,security,stimulation,False,merged_and_one_record_removed
+1795,1796,3300,3301,0.9599061608314514,stimulation,hedonism,False,merged_and_one_record_removed
+1801,1802,10675,10676,0.9905750155448914,self direction,self direction,True,merged_and_one_record_removed
+1802,1803,3325,3326,0.9925872683525085,security,hedonism,False,merged_and_one_record_removed
+1806,1807,10683,10684,0.9964701533317566,self direction,stimulation,False,merged_and_one_record_removed
+1812,1813,3365,3366,0.9652841091156006,self direction,hedonism,False,merged_and_one_record_removed
+1823,1824,3414,3415,0.977344810962677,self direction,hedonism,False,merged_and_one_record_removed
+1827,1828,10723,10724,0.9953347444534302,self direction,self direction,True,merged_and_one_record_removed
+1832,1833,3490,3491,0.9799690842628479,self direction,conformity,False,merged_and_one_record_removed
+1838,1839,3519,3520,0.995405375957489,stimulation,conformity,False,merged_and_one_record_removed
+1844,1845,3545,3546,0.9805653095245361,stimulation,benevolence,False,merged_and_one_record_removed
+1872,1873,2898,2899,0.9669623970985413,security,hedonism,False,merged_and_one_record_removed
+1882,1883,2951,2952,0.9954058527946472,security,hedonism,False,merged_and_one_record_removed
+1885,1886,2965,2966,0.9786027669906616,security,benevolence,False,merged_and_one_record_removed
+1891,1892,10480,10481,0.9501520395278931,security,self direction,False,merged_and_one_record_removed
+1896,1897,2996,2997,0.9868894219398499,security,hedonism,False,merged_and_one_record_removed
+1904,1905,3030,3031,0.9503316283226013,self direction,conformity,False,merged_and_one_record_removed
+1905,1906,10521,10522,0.9705339670181274,security,stimulation,False,merged_and_one_record_removed
+1906,1907,3039,3040,0.9767177104949951,stimulation,conformity,False,merged_and_one_record_removed
+1910,1911,3053,3054,0.9880161285400391,self direction,conformity,False,merged_and_one_record_removed
+1914,1915,3072,3073,0.9665459990501404,stimulation,hedonism,False,merged_and_one_record_removed
+1922,1923,10567,10568,0.9732798337936401,security,self direction,False,merged_and_one_record_removed
+1925,1926,3155,3156,0.9819263219833374,self direction,benevolence,False,merged_and_one_record_removed
+1926,1927,3158,3159,0.9669724702835083,self direction,conformity,False,merged_and_one_record_removed
+1929,1930,8931,8932,0.9823728203773499,security,power,False,merged_and_one_record_removed
+1931,1932,8934,8935,0.9782539010047913,security,self direction,False,merged_and_one_record_removed
+1941,1942,8937,8938,0.9693962931632996,security,power,False,merged_and_one_record_removed
+1987,1988,9175,9176,0.9589956402778625,security,self direction,False,merged_and_one_record_removed
+1995,1996,9182,9183,0.9921169281005859,self direction,self direction,True,merged_and_one_record_removed
+2009,2010,9189,9190,0.9963328838348389,security,security,True,merged_and_one_record_removed
+2014,2015,9199,9200,0.9811469912528992,security,self direction,False,merged_and_one_record_removed
+2016,2017,9200,9201,0.9897069931030273,security,tradition,False,merged_and_one_record_removed
+2019,2020,9201,9202,0.9904173612594604,security,power,False,merged_and_one_record_removed
+2044,2045,9216,9217,0.9971871376037598,self direction,self direction,True,merged_and_one_record_removed
+2221,2222,2328,2329,0.976401686668396,security,security,True,merged_and_one_record_removed
+2238,2239,8908,8909,0.9536612629890442,stimulation,self direction,False,merged_and_one_record_removed
+2343,2344,5245,5246,0.9597126245498657,self direction,benevolence,False,merged_and_one_record_removed
+2347,2348,5260,5261,0.9833190441131592,self direction,benevolence,False,merged_and_one_record_removed
+2358,2359,5368,5369,0.9587220549583435,self direction,conformity,False,merged_and_one_record_removed
+2365,2366,5410,5411,0.9690882563591003,stimulation,conformity,False,merged_and_one_record_removed
+2371,2372,5446,5447,0.9716126918792725,security,benevolence,False,merged_and_one_record_removed
+2372,2373,5453,5454,0.9526381492614746,security,benevolence,False,merged_and_one_record_removed
+2373,2374,5468,5469,0.9912698864936829,self direction,conformity,False,merged_and_one_record_removed
+2381,2382,5507,5508,0.991281270980835,self direction,conformity,False,merged_and_one_record_removed
+2384,2385,5508,5509,0.9849048852920532,stimulation,conformity,False,merged_and_one_record_removed
+2396,2397,5575,5576,0.9857466220855713,self direction,benevolence,False,merged_and_one_record_removed
+2409,2410,11078,11079,0.9904385209083557,self direction,self direction,True,merged_and_one_record_removed
+2416,2417,5735,5736,0.9519569277763367,security,hedonism,False,merged_and_one_record_removed
+2420,2421,5745,5746,0.9723551869392395,self direction,benevolence,False,merged_and_one_record_removed
+2422,2423,5757,5758,0.9793318510055542,stimulation,hedonism,False,merged_and_one_record_removed
+2423,2424,5763,5764,0.9881112575531006,self direction,hedonism,False,merged_and_one_record_removed
+2428,2429,5793,5794,0.9816707372665405,self direction,benevolence,False,merged_and_one_record_removed
+2434,2435,5853,5854,0.9564329385757446,self direction,conformity,False,merged_and_one_record_removed
+2439,2440,5910,5911,0.9670421481132507,self direction,hedonism,False,merged_and_one_record_removed
+2448,2449,5974,5975,0.9796445369720459,stimulation,conformity,False,merged_and_one_record_removed
+2454,2455,6084,6085,0.9683123826980591,security,benevolence,False,merged_and_one_record_removed
+2456,2457,6102,6103,0.9582122564315796,stimulation,conformity,False,merged_and_one_record_removed
+2462,2463,6164,6165,0.9647448062896729,stimulation,hedonism,False,merged_and_one_record_removed
+2465,2466,6194,6195,0.9674351215362549,stimulation,conformity,False,merged_and_one_record_removed
+2466,2467,9014,9015,0.9618323445320129,security,power,False,merged_and_one_record_removed
+2472,2473,6396,6397,0.9573724865913391,self direction,benevolence,False,merged_and_one_record_removed
+2478,2479,6462,6463,0.9512015581130981,security,benevolence,False,merged_and_one_record_removed
+2482,2483,9923,9924,0.9853688478469849,security,self direction,False,merged_and_one_record_removed
+2491,2492,6494,6495,0.9794780611991882,stimulation,benevolence,False,merged_and_one_record_removed
+2493,2494,6496,6497,0.9853872656822205,security,hedonism,False,merged_and_one_record_removed
+2498,2499,6528,6529,0.9912103414535522,security,benevolence,False,merged_and_one_record_removed
+2500,2501,6541,6542,0.9712478518486023,stimulation,benevolence,False,merged_and_one_record_removed
+2505,2506,6560,6561,0.9703376293182373,security,hedonism,False,merged_and_one_record_removed
+2516,2517,6953,6954,0.9924724698066711,stimulation,hedonism,False,merged_and_one_record_removed
+2518,2519,6985,6986,0.9812659621238708,self direction,conformity,False,merged_and_one_record_removed
+2519,2520,6999,7000,0.9831922650337219,stimulation,conformity,False,merged_and_one_record_removed
+2522,2523,7024,7025,0.9855893850326538,security,benevolence,False,merged_and_one_record_removed
+2524,2525,7035,7036,0.9550395607948303,self direction,hedonism,False,merged_and_one_record_removed
+2527,2528,7059,7060,0.9725591540336609,self direction,benevolence,False,merged_and_one_record_removed
+2529,2530,7077,7078,0.9722810387611389,security,achievement,False,merged_and_one_record_removed
+2542,2543,7135,7136,0.976729154586792,security,conformity,False,merged_and_one_record_removed
+2546,2547,10018,10019,0.9895268678665161,self direction,self direction,True,merged_and_one_record_removed
+2549,2550,7148,7149,0.9895561933517456,security,hedonism,False,merged_and_one_record_removed
+2550,2551,7151,7152,0.9721654057502747,self direction,hedonism,False,merged_and_one_record_removed
+2552,2553,7156,7157,0.995120644569397,stimulation,conformity,False,merged_and_one_record_removed
+2556,2557,7168,7169,0.9853013157844543,self direction,benevolence,False,merged_and_one_record_removed
+2564,2565,7222,7223,0.961215078830719,self direction,hedonism,False,merged_and_one_record_removed
+2572,2573,7866,7867,0.9788193702697754,self direction,benevolence,False,merged_and_one_record_removed
+2581,2582,7882,7883,0.9675750732421875,security,hedonism,False,merged_and_one_record_removed
+2606,2607,7911,7912,0.978110134601593,self direction,hedonism,False,merged_and_one_record_removed
+2607,2608,10141,10142,0.9765101075172424,self direction,self direction,True,merged_and_one_record_removed
+2608,2609,7917,7918,0.9826561212539673,self direction,benevolence,False,merged_and_one_record_removed
+2617,2618,7947,7948,0.9731813669204712,stimulation,hedonism,False,merged_and_one_record_removed
+2618,2619,10150,10151,0.9830118417739868,stimulation,self direction,False,merged_and_one_record_removed
+2649,2650,10326,10327,0.9897236824035645,self direction,self direction,True,merged_and_one_record_removed
+2650,2651,2730,2731,0.9814741015434265,self direction,self direction,True,merged_and_one_record_removed
+2651,2652,2734,2735,0.9925518035888672,self direction,self direction,True,merged_and_one_record_removed
+2654,2655,2738,2739,0.9739981889724731,self direction,self direction,True,merged_and_one_record_removed
+2655,2656,2710,2711,0.970810055732727,security,security,True,merged_and_one_record_removed
+2656,2657,2711,2712,0.9513162970542908,security,security,True,merged_and_one_record_removed
+2658,2659,2716,2717,0.9895505309104919,self direction,self direction,True,merged_and_one_record_removed
+2664,2665,8742,8743,0.9892663359642029,stimulation,hedonism,False,merged_and_one_record_removed
+2667,2668,8504,8505,0.9777662754058838,stimulation,benevolence,False,merged_and_one_record_removed
+2669,2670,8757,8758,0.9777976274490356,stimulation,hedonism,False,merged_and_one_record_removed
+2676,2677,8821,8822,0.9623612761497498,stimulation,conformity,False,merged_and_one_record_removed
+2689,2690,11128,11129,0.9817199110984802,security,self direction,False,merged_and_one_record_removed
+2698,2699,3977,3978,0.978346586227417,self direction,conformity,False,merged_and_one_record_removed
+2699,2700,3988,3989,0.9725673198699951,security,benevolence,False,merged_and_one_record_removed
+2703,2704,3998,3999,0.9522143602371216,self direction,achievement,False,merged_and_one_record_removed
+2755,2756,4139,4140,0.9838650822639465,stimulation,conformity,False,merged_and_one_record_removed
+2762,2763,4157,4158,0.9510690569877625,stimulation,hedonism,False,merged_and_one_record_removed
+2792,2793,3423,3424,0.9761210083961487,stimulation,hedonism,False,merged_and_one_record_removed
+2820,2821,10010,10011,0.9763948917388916,security,self direction,False,merged_and_one_record_removed
+2821,2822,7187,7188,0.9831994771957397,self direction,benevolence,False,merged_and_one_record_removed
+2835,2836,2847,2848,0.9755065441131592,self direction,self direction,True,merged_and_one_record_removed
+2862,2863,7875,7876,0.9852311015129089,self direction,hedonism,False,merged_and_one_record_removed
+2866,2867,10820,10821,0.9997845888137817,self direction,stimulation,False,merged_and_one_record_removed
+3328,3329,10679,10680,0.9984868168830872,hedonism,stimulation,False,merged_and_one_record_removed
+4083,4084,10883,10884,0.9665968418121338,hedonism,self direction,False,merged_and_one_record_removed
+4320,4321,4448,4449,0.9858282804489136,conformity,conformity,True,merged_and_one_record_removed
+4486,4487,9781,9782,0.9945881366729736,hedonism,power,False,merged_and_one_record_removed
+4592,4593,4920,4921,0.9573370218276978,hedonism,hedonism,True,merged_and_one_record_removed
+5973,5974,9875,9876,0.989922821521759,conformity,self direction,False,merged_and_one_record_removed
+5979,5980,9876,9877,0.9782590866088867,conformity,self direction,False,merged_and_one_record_removed
+7278,7279,9018,9019,0.9959279894828796,conformity,self direction,False,merged_and_one_record_removed
+7560,7561,10062,10063,0.9836962819099426,achievement,self direction,False,merged_and_one_record_removed
+7857,7858,10105,10106,0.99589604139328,hedonism,tradition,False,merged_and_one_record_removed
+7865,7866,10113,10114,0.9969184994697571,hedonism,self direction,False,merged_and_one_record_removed
+8091,8092,10181,10182,0.9526758193969727,conformity,self direction,False,merged_and_one_record_removed
+8467,8468,11115,11116,0.9520053267478943,conformity,self direction,False,merged_and_one_record_removed

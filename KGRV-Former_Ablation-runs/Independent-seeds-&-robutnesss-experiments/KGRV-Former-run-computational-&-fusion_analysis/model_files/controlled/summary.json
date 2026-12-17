@@ -1,0 +1,267 @@
+{
+  "experiment_name": "Controlled BERT quick run with matched training controls",
+  "baseline_definition": "BERT with learnable last-four-layer aggregation, masked-mean pooling, and a linear ten-class classifier. KGRV-specific semantic, label-wise, relational, higher-order, structural, and fusion modules are absent.",
+  "selected_lr": 5e-05,
+  "selected_search_config": {
+    "lr": 5e-05,
+    "weight_decay": 0.010984,
+    "dropout": 0.084418,
+    "gat_dropout": 0.270805,
+    "contrastive_weight": 0.046682,
+    "value_reg_weight": 0.024336,
+    "graph_mix_init": 0.117678,
+    "fgm_eps": 0.204652,
+    "logit_scale_init": 11.707882
+  },
+  "search_strategy": "fixed_previous_pso_config_no_search",
+  "cv_mean_macro_f1": null,
+  "cv_std_macro_f1": null,
+  "selection_summary": {
+    "best_epoch": 5,
+    "best_macro_f1": 0.8139592953206141,
+    "best_weighted_f1": 0.7814265464164952,
+    "best_accuracy": 0.781414994720169
+  },
+  "val_metrics": {
+    "accuracy": 0.781414994720169,
+    "macro_f1": 0.8139592953206141,
+    "weighted_f1": 0.7814265464164952,
+    "loss": 0.2513370979733828
+  },
+  "test_metrics": {
+    "accuracy": 0.7881508078994613,
+    "macro_f1": 0.7917917144710209,
+    "weighted_f1": 0.7850710642989496,
+    "loss": 0.2173781004961598
+  },
+  "test_metrics_final": {
+    "accuracy": 0.7881508078994613,
+    "macro_f1": 0.7917917144710209,
+    "weighted_f1": 0.7850710642989496,
+    "loss": 0.2173781004961598
+  },
+  "computational_performance": {
+    "model": "Controlled BERT",
+    "device_name": "NVIDIA GeForce RTX 4090",
+    "total_params": 109598478,
+    "trainable_params": 109598478,
+    "checkpoint_path": "outputs/controlled_bert/controlled_bert_final_state_dict.pt",
+    "checkpoint_size_mib": 418.1699438095093,
+    "training_time_definition": "Final retraining on the complete training pool for the selected number of epochs; CV and epoch-selection runs excluded.",
+    "training_epochs": 8,
+    "training_samples_before_train_only_augmentation": 9469,
+    "training_time_seconds": 730.2372098900378,
+    "training_time_minutes": 12.170620164833963,
+    "peak_gpu_memory_allocated_mib": 2453.689453125,
+    "peak_gpu_memory_reserved_mib": 2604.0,
+    "latency_ms_per_sample": 0.9440072304399195,
+    "latency_ms_per_batch": 7.547541062512466,
+    "throughput_samples_per_second": 1059.3139202270593,
+    "benchmark_samples": 1671,
+    "benchmark_batches": 209,
+    "benchmark_batch_size": 8,
+    "benchmark_repeats": 3,
+    "benchmark_warmup_batches": 10,
+    "benchmark_repeat_elapsed_seconds": [
+      1.576433278620243,
+      1.5731515660881996,
+      1.5827234014868736
+    ],
+    "maximum_sequence_length": 128,
+    "tokenization_included_in_latency": false,
+    "host_to_device_transfer_included_in_latency": true
+  },
+  "label_order": [
+    "self_direction",
+    "stimulation",
+    "hedonism",
+    "achievement",
+    "power",
+    "security",
+    "conformity",
+    "tradition",
+    "benevolence",
+    "universalism"
+  ],
+  "display_labels": [
+    "self direction",
+    "stimulation",
+    "hedonism",
+    "achievement",
+    "power",
+    "security",
+    "conformity",
+    "tradition",
+    "benevolence",
+    "universalism"
+  ],
+  "lr_results": [
+    {
+      "method": "fixed_previous_pso_config",
+      "note": "PSO search skipped; configuration loaded from previous best PSO run.",
+      "candidate_config": {
+        "lr": 5e-05,
+        "weight_decay": 0.010984,
+        "dropout": 0.084418,
+        "gat_dropout": 0.270805,
+        "contrastive_weight": 0.046682,
+        "value_reg_weight": 0.024336,
+        "graph_mix_init": 0.117678,
+        "fgm_eps": 0.204652,
+        "logit_scale_init": 11.707882
+      }
+    }
+  ],
+  "resampling": {
+    "selection_augmentation": {
+      "mode": "hybrid_weighted_sampler_plus_synthetic_text",
+      "median_count": 723,
+      "trigger_threshold": 217,
+      "classes": {
+        "self_direction": {
+          "original": 2124,
+          "target": 2124,
+          "synthetic_added": 0
+        },
+        "stimulation": {
+          "original": 812,
+          "target": 812,
+          "synthetic_added": 0
+        },
+        "hedonism": {
+          "original": 1387,
+          "target": 1387,
+          "synthetic_added": 0
+        },
+        "achievement": {
+          "original": 484,
+          "target": 484,
+          "synthetic_added": 0
+        },
+        "power": {
+          "original": 222,
+          "target": 222,
+          "synthetic_added": 0
+        },
+        "security": {
+          "original": 634,
+          "target": 634,
+          "synthetic_added": 0
+        },
+        "conformity": {
+          "original": 1599,
+          "target": 1599,
+          "synthetic_added": 0
+        },
+        "tradition": {
+          "original": 50,
+          "target": 63,
+          "synthetic_added": 13
+        },
+        "benevolence": {
+          "original": 1119,
+          "target": 1119,
+          "synthetic_added": 0
+        },
+        "universalism": {
+          "original": 91,
+          "target": 114,
+          "synthetic_added": 23
+        }
+      }
+    },
+    "final_augmentation": {
+      "mode": "hybrid_weighted_sampler_plus_synthetic_text",
+      "median_count": 803,
+      "trigger_threshold": 241,
+      "classes": {
+        "self_direction": {
+          "original": 2360,
+          "target": 2360,
+          "synthetic_added": 0
+        },
+        "stimulation": {
+          "original": 902,
+          "target": 902,
+          "synthetic_added": 0
+        },
+        "hedonism": {
+          "original": 1541,
+          "target": 1541,
+          "synthetic_added": 0
+        },
+        "achievement": {
+          "original": 538,
+          "target": 538,
+          "synthetic_added": 0
+        },
+        "power": {
+          "original": 247,
+          "target": 247,
+          "synthetic_added": 0
+        },
+        "security": {
+          "original": 705,
+          "target": 705,
+          "synthetic_added": 0
+        },
+        "conformity": {
+          "original": 1777,
+          "target": 1777,
+          "synthetic_added": 0
+        },
+        "tradition": {
+          "original": 55,
+          "target": 69,
+          "synthetic_added": 14
+        },
+        "benevolence": {
+          "original": 1243,
+          "target": 1243,
+          "synthetic_added": 0
+        },
+        "universalism": {
+          "original": 101,
+          "target": 127,
+          "synthetic_added": 26
+        }
+      }
+    },
+    "weighted_sampler": true
+  },
+  "matched_training_controls": {
+    "same_train_test_split_seed": 42,
+    "maximum_length": 128,
+    "batch_size": 8,
+    "epochs": 8,
+    "optimizer": "AdamW",
+    "weight_decay": 0.010984,
+    "warmup_ratio": 0.1,
+    "gradient_clipping": 1.0,
+    "weighted_sampler": true,
+    "train_only_synthetic_augmentation": true,
+    "focal_loss": true,
+    "supervised_contrastive_loss": true,
+    "contrastive_weight": 0.046682,
+    "fgm": true,
+    "fgm_epsilon": 0.204652
+  },
+  "architecture_flags": {
+    "semantic_label_prototypes": false,
+    "labelwise_cross_attention": false,
+    "relation_graph_transformer": false,
+    "higher_order_aux_head": false,
+    "prototype_structure_regularization_active": false,
+    "sample_dynamic_fusion": false
+  },
+  "final_retraining": {
+    "best_epoch": 5,
+    "final_epochs": 8,
+    "epoch_buffer": 0,
+    "min_epochs": 8
+  },
+  "true_final_retraining_on_all_X_tr": true,
+  "kfold_used": false,
+  "pipeline_wall_time_seconds": 1391.8141888268292,
+  "pipeline_wall_time_note": "Includes optional CV, epoch selection, final retraining, evaluation, benchmarking, and report preparation. Do not use this value as the main architecture training-time comparison."
+}
