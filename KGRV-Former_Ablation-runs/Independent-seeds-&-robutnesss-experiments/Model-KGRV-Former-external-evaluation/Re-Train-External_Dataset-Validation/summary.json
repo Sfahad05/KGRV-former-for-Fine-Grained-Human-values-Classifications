@@ -1,0 +1,174 @@
+{
+  "experiment": "B_external_domain_training",
+  "selected_lr": 5e-05,
+  "selected_search_config": {
+    "lr": 5e-05,
+    "weight_decay": 0.010984,
+    "dropout": 0.084418,
+    "gat_dropout": 0.270805,
+    "contrastive_weight": 0.046682,
+    "value_reg_weight": 0.024336,
+    "graph_mix_init": 0.117678,
+    "fgm_eps": 0.204652,
+    "logit_scale_init": 11.707882
+  },
+  "search_strategy": "fixed_previous_pso_config_no_search",
+  "cv_summary": null,
+  "selection_summary": {
+    "best_epoch": 5,
+    "best_macro_f1": 0.8980332272961349,
+    "best_weighted_f1": 0.9491137927709986,
+    "best_accuracy": 0.95
+  },
+  "validation_metrics": {
+    "accuracy": 0.95,
+    "macro_f1": 0.8980332272961349,
+    "weighted_f1": 0.9491137927709986,
+    "loss": 0.17041321955621241
+  },
+  "test_metrics": {
+    "accuracy": 0.9516509433962265,
+    "macro_f1": 0.8726407364930884,
+    "weighted_f1": 0.9496798745703733,
+    "loss": 0.16454898994767442
+  },
+  "label_order": [
+    "self_direction",
+    "stimulation",
+    "hedonism",
+    "achievement",
+    "power",
+    "security",
+    "conformity",
+    "tradition",
+    "benevolence",
+    "universalism"
+  ],
+  "bert_model": "/root/autodl-tmp/cache/hub/models--bert-base-uncased/snapshots/86b5e0934494bd15c9632b12f734a8a67f723594",
+  "max_length": 128,
+  "batch_size": 8,
+  "epochs_configured": 8,
+  "train_pool_size": 4799,
+  "test_size": 848,
+  "best_epoch": 5,
+  "final_epochs": 8,
+  "training_augmentation": {
+    "model_selection": {
+      "mode": "hybrid_weighted_sampler_plus_synthetic_text",
+      "median_count": 193,
+      "trigger_threshold": 58,
+      "classes": {
+        "Self_direction": {
+          "original": 374,
+          "target": 374,
+          "synthetic_added": 0
+        },
+        "Stimulation": {
+          "original": 47,
+          "target": 58,
+          "synthetic_added": 11
+        },
+        "Hedonism": {
+          "original": 373,
+          "target": 373,
+          "synthetic_added": 0
+        },
+        "Achievement": {
+          "original": 558,
+          "target": 558,
+          "synthetic_added": 0
+        },
+        "Power": {
+          "original": 212,
+          "target": 212,
+          "synthetic_added": 0
+        },
+        "Security": {
+          "original": 114,
+          "target": 114,
+          "synthetic_added": 0
+        },
+        "Conformity": {
+          "original": 2280,
+          "target": 2280,
+          "synthetic_added": 0
+        },
+        "Tradition": {
+          "original": 43,
+          "target": 54,
+          "synthetic_added": 11
+        },
+        "Benevolence": {
+          "original": 144,
+          "target": 144,
+          "synthetic_added": 0
+        },
+        "Universalism": {
+          "original": 174,
+          "target": 174,
+          "synthetic_added": 0
+        }
+      }
+    },
+    "final_training": {
+      "mode": "hybrid_weighted_sampler_plus_synthetic_text",
+      "median_count": 214,
+      "trigger_threshold": 64,
+      "classes": {
+        "Self_direction": {
+          "original": 416,
+          "target": 416,
+          "synthetic_added": 0
+        },
+        "Stimulation": {
+          "original": 52,
+          "target": 64,
+          "synthetic_added": 12
+        },
+        "Hedonism": {
+          "original": 415,
+          "target": 415,
+          "synthetic_added": 0
+        },
+        "Achievement": {
+          "original": 620,
+          "target": 620,
+          "synthetic_added": 0
+        },
+        "Power": {
+          "original": 235,
+          "target": 235,
+          "synthetic_added": 0
+        },
+        "Security": {
+          "original": 127,
+          "target": 127,
+          "synthetic_added": 0
+        },
+        "Conformity": {
+          "original": 2533,
+          "target": 2533,
+          "synthetic_added": 0
+        },
+        "Tradition": {
+          "original": 48,
+          "target": 60,
+          "synthetic_added": 12
+        },
+        "Benevolence": {
+          "original": 160,
+          "target": 160,
+          "synthetic_added": 0
+        },
+        "Universalism": {
+          "original": 193,
+          "target": 193,
+          "synthetic_added": 0
+        }
+      }
+    },
+    "weighted_sampler": true
+  },
+  "checkpoint": "kgrv_former_external_trained_state_dict.pt",
+  "note": "This checkpoint is trained on the external dataset and is distinct from the original AmazonHVV checkpoint."
+}

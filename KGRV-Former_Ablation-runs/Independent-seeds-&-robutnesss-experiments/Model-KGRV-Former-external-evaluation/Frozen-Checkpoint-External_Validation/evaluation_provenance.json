@@ -1,0 +1,28 @@
+{
+  "input_csv": "/root/.ssh/Jupyter_SVS-BERT/R1-R01/reviews-annotated.csv",
+  "input_csv_sha256": "543ee160cdc70877394405c300cb1e1e5175dd0e4b06081101237774269cdda0",
+  "checkpoint_file": "/root/.ssh/Jupyter_SVS-BERT/R1-R01/kgrv_former_final_state_dict.pt",
+  "checkpoint_sha256": "49c8eb2e7be629e0739156a4926aa6cdd5a6014b4e29b9be05c212304d091730",
+  "model_source": "/root/.ssh/Jupyter_SVS-BERT/R1-R01/Model-KGRV-former_WITH_COMPUTE_METRICS.py",
+  "positive_filter": "Phase1_Binary == 'Have Human Value Violations'",
+  "label_filter": "Phase2_Schwartz_Value is non-null and non-empty",
+  "text_column": "content",
+  "label_column": "Phase2_Schwartz_Value",
+  "app_column": "app_id",
+  "evaluation": "all eligible positive records; no split; frozen model; no parameter updates",
+  "max_length": 128,
+  "label_order": [
+    "self_direction",
+    "stimulation",
+    "hedonism",
+    "achievement",
+    "power",
+    "security",
+    "conformity",
+    "tradition",
+    "benevolence",
+    "universalism"
+  ],
+  "torch_version": "2.11.0+cu130",
+  "device": "cuda"
+}
