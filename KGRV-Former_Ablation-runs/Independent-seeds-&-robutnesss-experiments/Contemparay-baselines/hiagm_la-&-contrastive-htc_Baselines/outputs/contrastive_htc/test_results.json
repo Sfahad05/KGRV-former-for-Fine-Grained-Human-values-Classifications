@@ -1,0 +1,156 @@
+{
+  "test_rows": 1671,
+  "dataset_sha256": "fecbf2578fc0754be424f4882aed8d7eeb73af1bcb3382676258c4f4da6e090e",
+  "results": {
+    "macro": {
+      "checkpoint_epoch": 15,
+      "validation_best_score": 0.7810017625604385,
+      "test_metrics": {
+        "accuracy": 0.7594254937163375,
+        "micro_f1": 0.7594254937163375,
+        "macro_precision": 0.789142277845973,
+        "macro_recall": 0.7564352518170412,
+        "macro_f1": 0.7696887763187733,
+        "weighted_f1": 0.758038239722088,
+        "per_class": {
+          "self-direction": {
+            "precision": 0.8791946308724832,
+            "recall": 0.903448275862069,
+            "f1": 0.891156462585034,
+            "support": 435
+          },
+          "conformity": {
+            "precision": 0.5852090032154341,
+            "recall": 0.5909090909090909,
+            "f1": 0.5880452342487884,
+            "support": 308
+          },
+          "hedonism": {
+            "precision": 0.7345454545454545,
+            "recall": 0.7565543071161048,
+            "f1": 0.7453874538745388,
+            "support": 267
+          },
+          "benevolence": {
+            "precision": 0.71,
+            "recall": 0.6574074074074074,
+            "f1": 0.6826923076923077,
+            "support": 216
+          },
+          "stimulation": {
+            "precision": 0.8070175438596491,
+            "recall": 0.8789808917197452,
+            "f1": 0.8414634146341463,
+            "support": 157
+          },
+          "security": {
+            "precision": 0.7727272727272727,
+            "recall": 0.8095238095238095,
+            "f1": 0.7906976744186046,
+            "support": 126
+          },
+          "achievement": {
+            "precision": 0.7464788732394366,
+            "recall": 0.6091954022988506,
+            "f1": 0.6708860759493671,
+            "support": 87
+          },
+          "power": {
+            "precision": 0.90625,
+            "recall": 0.725,
+            "f1": 0.8055555555555556,
+            "support": 40
+          },
+          "universalism": {
+            "precision": 0.875,
+            "recall": 0.7,
+            "f1": 0.7777777777777778,
+            "support": 20
+          },
+          "tradition": {
+            "precision": 0.875,
+            "recall": 0.9333333333333333,
+            "f1": 0.9032258064516129,
+            "support": 15
+          }
+        },
+        "rows": 1671
+      }
+    },
+    "micro": {
+      "checkpoint_epoch": 3,
+      "validation_best_score": 0.7687434002111933,
+      "test_metrics": {
+        "accuracy": 0.7695990424895273,
+        "micro_f1": 0.7695990424895273,
+        "macro_precision": 0.6807809443046063,
+        "macro_recall": 0.6562509449224222,
+        "macro_f1": 0.6646979779936388,
+        "weighted_f1": 0.7625623461646329,
+        "per_class": {
+          "self-direction": {
+            "precision": 0.865546218487395,
+            "recall": 0.9471264367816092,
+            "f1": 0.9045005488474204,
+            "support": 435
+          },
+          "conformity": {
+            "precision": 0.647887323943662,
+            "recall": 0.5974025974025974,
+            "f1": 0.6216216216216216,
+            "support": 308
+          },
+          "hedonism": {
+            "precision": 0.7631578947368421,
+            "recall": 0.7602996254681648,
+            "f1": 0.7617260787992496,
+            "support": 267
+          },
+          "benevolence": {
+            "precision": 0.7216981132075472,
+            "recall": 0.7083333333333334,
+            "f1": 0.7149532710280374,
+            "support": 216
+          },
+          "stimulation": {
+            "precision": 0.7647058823529411,
+            "recall": 0.910828025477707,
+            "f1": 0.8313953488372093,
+            "support": 157
+          },
+          "security": {
+            "precision": 0.7637795275590551,
+            "recall": 0.7698412698412699,
+            "f1": 0.766798418972332,
+            "support": 126
+          },
+          "achievement": {
+            "precision": 0.8,
+            "recall": 0.6436781609195402,
+            "f1": 0.7133757961783439,
+            "support": 87
+          },
+          "power": {
+            "precision": 0.9310344827586207,
+            "recall": 0.675,
+            "f1": 0.782608695652174,
+            "support": 40
+          },
+          "universalism": {
+            "precision": 0.55,
+            "recall": 0.55,
+            "f1": 0.55,
+            "support": 20
+          },
+          "tradition": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 15
+          }
+        },
+        "rows": 1671
+      }
+    }
+  }
+}

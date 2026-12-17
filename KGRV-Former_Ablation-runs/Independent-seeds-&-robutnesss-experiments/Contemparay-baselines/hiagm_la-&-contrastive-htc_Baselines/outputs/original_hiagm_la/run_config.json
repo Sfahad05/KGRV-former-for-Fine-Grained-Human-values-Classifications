@@ -1,0 +1,260 @@
+{
+  "model": "Original HiAGM-LA, AmazonHVV dataset adaptation",
+  "seed": 2019,
+  "split_protocol": {
+    "dataset_file_name": "AmazonHVV.csv",
+    "dataset_sha256": "fecbf2578fc0754be424f4882aed8d7eeb73af1bcb3382676258c4f4da6e090e",
+    "rows": 11140,
+    "split_method": "original WOS preprocessing sequence used by HiAGM and Contrastive-HTC",
+    "shuffle_seed": 7,
+    "train_test_split_random_state": 0,
+    "test_fraction": 0.15,
+    "validation_fraction_of_remaining_train_pool": 0.2,
+    "stratification": null,
+    "train_rows": 7575,
+    "validation_rows": 1894,
+    "test_rows": 1671,
+    "test_size_reason": "Adjusted from upstream WOS 0.20 to 0.15 to match the 1,671-row KGRV-Former held-out set.",
+    "same_test_row_ids_as_kgrv_former": false,
+    "duplicate_removal": false,
+    "text_column": "Base_Reviews",
+    "title_concatenated": false,
+    "class_names": [
+      "self-direction",
+      "conformity",
+      "hedonism",
+      "benevolence",
+      "stimulation",
+      "security",
+      "achievement",
+      "power",
+      "universalism",
+      "tradition"
+    ],
+    "node_names": [
+      "openness to change",
+      "self-enhancement",
+      "conservation",
+      "self-transcendence",
+      "self-direction",
+      "conformity",
+      "hedonism",
+      "benevolence",
+      "stimulation",
+      "security",
+      "achievement",
+      "power",
+      "universalism",
+      "tradition"
+    ],
+    "hedonism_parent_targets": "Both parent targets are 1.0; graph edge priors remain 0.5/0.5."
+  },
+  "train_rows": 7575,
+  "validation_rows": 1894,
+  "test_rows": 1671,
+  "architecture": {
+    "word_embeddings": "GloVe 6B 300d",
+    "vocabulary_min_frequency": 5,
+    "vocabulary_max_size": 50000,
+    "vocabulary_corpus": "train + validation + test + pretrained GloVe vocabulary, as upstream Vocab",
+    "bigru_hidden_per_direction": 64,
+    "cnn_kernels": [
+      2,
+      3,
+      4
+    ],
+    "cnn_filters_per_kernel": 100,
+    "top_k": 1,
+    "hierarchy_nodes": [
+      "openness to change",
+      "self-enhancement",
+      "conservation",
+      "self-transcendence",
+      "self-direction",
+      "conformity",
+      "hedonism",
+      "benevolence",
+      "stimulation",
+      "security",
+      "achievement",
+      "power",
+      "universalism",
+      "tradition"
+    ],
+    "hierarchy_edges": "Schwartz DAG; hedonism has two parents",
+    "classification_objective": "BCEWithLogitsLoss over 14 hierarchical nodes",
+    "final_prediction": "argmax over the ten leaf logits",
+    "recursive_regularization": 1e-06
+  },
+  "training": {
+    "optimizer": "torch.optim.Adam (upstream)",
+    "learning_rate": 0.0001,
+    "batch_size": 64,
+    "evaluation_batch_size": 512,
+    "max_epochs": 200,
+    "early_stopping": 200,
+    "lr_patience": 5,
+    "lr_decay": 1.0,
+    "final_refit": false,
+    "checkpoint_selection": "separate best validation Macro-F1 and Micro-F1"
+  },
+  "test_results": {
+    "best_macro": {
+      "checkpoint_epoch": 125,
+      "validation_best_performance": [
+        0.7470960929250264,
+        0.7651758643979635
+      ],
+      "test_metrics": {
+        "accuracy": 0.7103530819868342,
+        "micro_f1": 0.7103530819868342,
+        "macro_precision": 0.7229536822171998,
+        "macro_recall": 0.6934652191617904,
+        "macro_f1": 0.7045801027843341,
+        "weighted_f1": 0.7038578577991054,
+        "per_class": {
+          "self-direction": {
+            "precision": 0.8336886993603412,
+            "recall": 0.8988505747126436,
+            "f1": 0.8650442477876106,
+            "support": 435
+          },
+          "conformity": {
+            "precision": 0.6070038910505836,
+            "recall": 0.5064935064935064,
+            "f1": 0.552212389380531,
+            "support": 308
+          },
+          "hedonism": {
+            "precision": 0.6366559485530546,
+            "recall": 0.7415730337078652,
+            "f1": 0.6851211072664359,
+            "support": 267
+          },
+          "benevolence": {
+            "precision": 0.6666666666666666,
+            "recall": 0.6203703703703703,
+            "f1": 0.6426858513189448,
+            "support": 216
+          },
+          "stimulation": {
+            "precision": 0.7657142857142857,
+            "recall": 0.8535031847133758,
+            "f1": 0.8072289156626506,
+            "support": 157
+          },
+          "security": {
+            "precision": 0.671875,
+            "recall": 0.6825396825396826,
+            "f1": 0.6771653543307087,
+            "support": 126
+          },
+          "achievement": {
+            "precision": 0.5,
+            "recall": 0.3563218390804598,
+            "f1": 0.4161073825503356,
+            "support": 87
+          },
+          "power": {
+            "precision": 0.8157894736842105,
+            "recall": 0.775,
+            "f1": 0.7948717948717948,
+            "support": 40
+          },
+          "universalism": {
+            "precision": 0.875,
+            "recall": 0.7,
+            "f1": 0.7777777777777778,
+            "support": 20
+          },
+          "tradition": {
+            "precision": 0.8571428571428571,
+            "recall": 0.8,
+            "f1": 0.8275862068965517,
+            "support": 15
+          }
+        },
+        "rows": 1671
+      }
+    },
+    "best_micro": {
+      "checkpoint_epoch": 57,
+      "validation_best_performance": [
+        0.7470960929250264,
+        0.7122949845555036
+      ],
+      "test_metrics": {
+        "accuracy": 0.7199281867145422,
+        "micro_f1": 0.7199281867145422,
+        "macro_precision": 0.7409380816756241,
+        "macro_recall": 0.6709400500573008,
+        "macro_f1": 0.6923603021092147,
+        "weighted_f1": 0.7123667938307762,
+        "per_class": {
+          "self-direction": {
+            "precision": 0.8326446280991735,
+            "recall": 0.9264367816091954,
+            "f1": 0.8770402611534276,
+            "support": 435
+          },
+          "conformity": {
+            "precision": 0.6356275303643725,
+            "recall": 0.5097402597402597,
+            "f1": 0.5657657657657658,
+            "support": 308
+          },
+          "hedonism": {
+            "precision": 0.6920289855072463,
+            "recall": 0.7153558052434457,
+            "f1": 0.7034990791896869,
+            "support": 267
+          },
+          "benevolence": {
+            "precision": 0.5950413223140496,
+            "recall": 0.6666666666666666,
+            "f1": 0.62882096069869,
+            "support": 216
+          },
+          "stimulation": {
+            "precision": 0.7597765363128491,
+            "recall": 0.8662420382165605,
+            "f1": 0.8095238095238095,
+            "support": 157
+          },
+          "security": {
+            "precision": 0.71900826446281,
+            "recall": 0.6904761904761905,
+            "f1": 0.7044534412955465,
+            "support": 126
+          },
+          "achievement": {
+            "precision": 0.5517241379310345,
+            "recall": 0.367816091954023,
+            "f1": 0.4413793103448276,
+            "support": 87
+          },
+          "power": {
+            "precision": 0.8,
+            "recall": 0.8,
+            "f1": 0.8,
+            "support": 40
+          },
+          "universalism": {
+            "precision": 0.8235294117647058,
+            "recall": 0.7,
+            "f1": 0.7567567567567568,
+            "support": 20
+          },
+          "tradition": {
+            "precision": 1.0,
+            "recall": 0.4666666666666667,
+            "f1": 0.6363636363636364,
+            "support": 15
+          }
+        },
+        "rows": 1671
+      }
+    }
+  },
+  "dataset_sha256": "fecbf2578fc0754be424f4882aed8d7eeb73af1bcb3382676258c4f4da6e090e"
+}
